@@ -8,29 +8,29 @@ Kernel version:          6.12.74+deb13+1-amd64
 Architecture:            x86_64
 Window Protocol:         Wayland (XWayland)
 Available memory:        15869 MB
-Date:                    2026-04-18T21:26:03Z
+Date:                    2026-04-19T02:50:33Z
 [Licensing::Module] Trying to connect to existing licensing client channel...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-marcelo" at "2026-04-18T21:26:03.335953Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-marcelo" at "2026-04-19T02:50:33.722928Z"
 [SignatureVerifier] Application signature verification not supported on this platform.
 [Licensing::Client] Error: HandshakeResponse reported an error:
 	ResponseCode: 505
 	ResponseStatus: Unsupported protocol version '1.18.1'.
 [Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-marcelo"
 [Licensing::IpcConnector] LicenseClient-marcelo channel disconnected successfully.
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-marcelo-6000.4.3" at "2026-04-18T21:26:03.337105Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-marcelo-6000.4.3" at "2026-04-19T02:50:33.724116Z"
 [SignatureVerifier] Application signature verification not supported on this platform.
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.18.1+9fbee8e
-  Session Id:              208f141a88cc4395b6ed47b41fd45aa8
-  Correlation Id:          42aec2807d084dbecb88b3345f0d559d
-  External correlation Id: 2842345527426589715
+  Session Id:              f26ba271fa974f2cbb8d6116a1feb4a7
+  Correlation Id:          f5741ffeee7f8bf457cc57fd3dc3792c
+  External correlation Id: 5520608620714964996
   Machine Id:              0Z6N8U32cBk4HuL8YsfmTg5l1UI=
 [Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-marcelo-6000.4.3" (connect: 0.00s, validation: 0.01s, handshake: 0.00s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-marcelo-6000.4.3-notifications" at "2026-04-18T21:26:03.342736Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-marcelo-6000.4.3-notifications" at "2026-04-19T02:50:33.729611Z"
 [Licensing::Module] Licensing Background thread has ended after 0.01s
 Selected window backend: (null) 
-Gtk-Message: 18:26:03.402: Failed to load module "canberra-gtk-module"
-Gtk-Message: 18:26:03.403: Failed to load module "canberra-gtk-module"
+Gtk-Message: 23:50:33.798: Failed to load module "canberra-gtk-module"
+Gtk-Message: 23:50:33.798: Failed to load module "canberra-gtk-module"
 Desktop is 3286 x 1080 @ 60 Hz
 Initialize udev device monitor.
 
@@ -42,11 +42,11 @@ Unity
 -name
 AssetImportWorker0
 -projectPath
-/home/marcelo/sandbox/space/projetorealidadevirtual
+/home/marcelo/sandbox/space/aero-vr-app
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-45817
+41799
 -licensingIpc
 LicenseClient-marcelo
 -force-vulkan
@@ -56,8 +56,8 @@ LicenseClient-marcelo
 8
 -gc-helper-count
 1
-Successfully changed project path to: /home/marcelo/sandbox/space/projetorealidadevirtual
-/home/marcelo/sandbox/space/projetorealidadevirtual
+Successfully changed project path to: /home/marcelo/sandbox/space/aero-vr-app
+/home/marcelo/sandbox/space/aero-vr-app
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
@@ -93,12 +93,12 @@ Successfully changed project path to: /home/marcelo/sandbox/space/projetorealida
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [139674304272960]  Target information:
+Player connection [140626715441728]  Target information:
 
-Player connection [139674304272960]  * "[IP] 192.168.0.125 [Port] 0 [Flags] 2 [Guid] 763752585 [EditorId] 763752585 [Version] 1048832 [Id] LinuxEditor(16,192.168.0.125) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
+Player connection [140626715441728]  * "[IP] 192.168.0.125 [Port] 0 [Flags] 2 [Guid] 1241957672 [EditorId] 1241957672 [Version] 1048832 [Id] LinuxEditor(16,192.168.0.125) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
 
-Player connection [139674304272960] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [139674304272960] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [140626715441728] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [140626715441728] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 3
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -112,7 +112,7 @@ Library Redirect Path: Library/
 [Physics::Module] Threading Mode: Multi-Threaded
 Initialize engine version: 6000.4.3f1 (39d1a88d4dd1)
 [Subsystems] Discovering subsystems at path /home/marcelo/Unity/Hub/Editor/6000.4.3f1/Editor/Data/Resources/UnitySubsystems
-[Subsystems] Discovering subsystems at path /home/marcelo/sandbox/space/projetorealidadevirtual/Assets
+[Subsystems] Discovering subsystems at path /home/marcelo/sandbox/space/aero-vr-app/Assets
 Forcing GfxDevice: Vulkan
 GfxDevice: creating device client; kGfxThreadingModeThreaded
 [vulkan] LoadVulkanLibrary libvulkan.so.1[vulkan] Loaded instance function vkGetInstanceProcAddr
@@ -151,10 +151,10 @@ GfxDevice: creating device client; kGfxThreadingModeThreaded
 [vulkan] Loaded instance function vkGetPhysicalDeviceProperties
 [vulkan] Loaded instance function vkEnumeratePhysicalDevices
 [Vulkan init] SelectPhysicalDevice requestedDeviceIndex=-1 xrDevice=(nil)
-[Vulkan init] Physical Device 0x561615e11b50 [0]: "Intel(R) UHD Graphics 620 (WHL GT2)" deviceType=1 vendorID=8086 deviceID=3ea0
-[Vulkan init] Physical Device 0x561615e11b20 [1]: "Intel(R) UHD Graphics 620 (WHL GT2)" deviceType=1 vendorID=8086 deviceID=3ea0
-[Vulkan init] Physical Device 0x561615e11af0 [2]: "llvmpipe (LLVM 19.1.7, 256 bits)" deviceType=4 vendorID=10005 deviceID=0
-[Vulkan init] Physical Device 0x561615e0b780 [3]: "llvmpipe (LLVM 19.1.7, 256 bits)" deviceType=4 vendorID=10005 deviceID=0
+[Vulkan init] Physical Device 0x555a65b39560 [0]: "Intel(R) UHD Graphics 620 (WHL GT2)" deviceType=1 vendorID=8086 deviceID=3ea0
+[Vulkan init] Physical Device 0x555a65b40a20 [1]: "Intel(R) UHD Graphics 620 (WHL GT2)" deviceType=1 vendorID=8086 deviceID=3ea0
+[Vulkan init] Physical Device 0x555a65b412b0 [2]: "llvmpipe (LLVM 19.1.7, 256 bits)" deviceType=4 vendorID=10005 deviceID=0
+[Vulkan init] Physical Device 0x555a65b3f480 [3]: "llvmpipe (LLVM 19.1.7, 256 bits)" deviceType=4 vendorID=10005 deviceID=0
 Vulkan detection: 2
 [Vulkan init] extensions: count=25
 [Vulkan init] extensions: name=VK_EXT_acquire_drm_display [enabled=0, external=0]
@@ -244,11 +244,11 @@ Vulkan detection: 2
 [vulkan] Loaded instance function vkCmdEndDebugUtilsLabelEXT
 [vulkan] Loaded instance function vkCmdInsertDebugUtilsLabelEXT
 [Vulkan init] SelectPhysicalDevice requestedDeviceIndex=-1 xrDevice=(nil)
-[Vulkan init] Physical Device 0x561615dc0ca0 [0]: "Intel(R) UHD Graphics 620 (WHL GT2)" deviceType=1 vendorID=8086 deviceID=3ea0
-[Vulkan init] Physical Device 0x561615e142b0 [1]: "Intel(R) UHD Graphics 620 (WHL GT2)" deviceType=1 vendorID=8086 deviceID=3ea0
-[Vulkan init] Physical Device 0x561615de56a0 [2]: "llvmpipe (LLVM 19.1.7, 256 bits)" deviceType=4 vendorID=10005 deviceID=0
-[Vulkan init] Physical Device 0x561615de5670 [3]: "llvmpipe (LLVM 19.1.7, 256 bits)" deviceType=4 vendorID=10005 deviceID=0
-[Vulkan init] Selected physical device 0x561615dc0ca0
+[Vulkan init] Physical Device 0x555a65ab0b80 [0]: "Intel(R) UHD Graphics 620 (WHL GT2)" deviceType=1 vendorID=8086 deviceID=3ea0
+[Vulkan init] Physical Device 0x555a65b3be20 [1]: "Intel(R) UHD Graphics 620 (WHL GT2)" deviceType=1 vendorID=8086 deviceID=3ea0
+[Vulkan init] Physical Device 0x555a65b3be90 [2]: "llvmpipe (LLVM 19.1.7, 256 bits)" deviceType=4 vendorID=10005 deviceID=0
+[Vulkan init] Physical Device 0x555a65aaf330 [3]: "llvmpipe (LLVM 19.1.7, 256 bits)" deviceType=4 vendorID=10005 deviceID=0
+[Vulkan init] Selected physical device 0x555a65ab0b80
 [Vulkan init] Graphics queue count=1
 [Vulkan init] extensions: count=178
 [Vulkan init] extensions: name=VK_AMD_buffer_marker [enabled=0, external=0]
@@ -585,7 +585,7 @@ Initialize mono
 Mono path[0] = '/home/marcelo/Unity/Hub/Editor/6000.4.3f1/Editor/Data/Managed'
 Mono path[1] = '/home/marcelo/Unity/Hub/Editor/6000.4.3f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-linux'
 Mono config path = '/home/marcelo/Unity/Hub/Editor/6000.4.3f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56404
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56259
 CodeReloadManager initialized
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
@@ -597,7 +597,7 @@ Registering precompiled unity dll's ...
   Expiration: Unlimited
 Register platform support module: /home/marcelo/Unity/Hub/Editor/6000.4.3f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
 Register platform support module: /home/marcelo/Unity/Hub/Editor/6000.4.3f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/UnityEditor.LinuxStandalone.Extensions.dll
-Registered in 0,003787 seconds.
+Registered in 0,002749 seconds.
 Native extension for LinuxStandalone target not found
 Native extension for Android target not found
 Package Manager log level set to [2]
@@ -609,23 +609,23 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0,629 seconds
-Domain Reload Profiling: 1226ms
-	BeginReloadAssembly (98ms)
-	RebuildCommonClasses (71ms)
-	RebuildNativeTypeToScriptingClass (20ms)
-	initialDomainReloadingComplete (96ms)
-	LoadAllAssembliesAndSetupDomain (309ms)
-		LoadAssemblies (97ms)
-		AnalyzeDomain (296ms)
-			TypeCache.Refresh (295ms)
-				TypeCache.ScanAssembly (276ms)
-	FinalizeReload (631ms)
+- Finished resetting the current domain, in  0,570 seconds
+Domain Reload Profiling: 1073ms
+	BeginReloadAssembly (85ms)
+	RebuildCommonClasses (51ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (71ms)
+	LoadAllAssembliesAndSetupDomain (281ms)
+		LoadAssemblies (85ms)
+		AnalyzeDomain (268ms)
+			TypeCache.Refresh (267ms)
+				TypeCache.ScanAssembly (249ms)
+	FinalizeReload (571ms)
 		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (78ms)
-			BeforeProcessingInitializeOnLoad (145ms)
-			ProcessInitializeOnLoadAttributes (176ms)
-			ProcessInitializeOnLoadMethodAttributes (124ms)
+			InitializePlatformSupportModulesInManaged (88ms)
+			BeforeProcessingInitializeOnLoad (128ms)
+			ProcessInitializeOnLoadAttributes (154ms)
+			ProcessInitializeOnLoadMethodAttributes (100ms)
 ========================================================================
 Worker process is ready to serve import requests
 Import Worker Mode flag is 0x00
@@ -644,39 +644,1462 @@ Native extension for Android target not found
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0,594 seconds
-Domain Reload Profiling: 950ms
-	BeginReloadAssembly (202ms)
-		DisableScriptedObjects (9ms)
-		CreateAndSetChildDomain (50ms)
-	RebuildCommonClasses (60ms)
-	RebuildNativeTypeToScriptingClass (15ms)
-	initialDomainReloadingComplete (39ms)
-	LoadAllAssembliesAndSetupDomain (38ms)
-		LoadAssemblies (84ms)
-		AnalyzeDomain (26ms)
-			TypeCache.Refresh (23ms)
-				TypeCache.ScanAssembly (13ms)
-	FinalizeReload (596ms)
+- Finished resetting the current domain, in  0,524 seconds
+Domain Reload Profiling: 808ms
+	BeginReloadAssembly (150ms)
+		DisableScriptedObjects (7ms)
+		CreateAndSetChildDomain (33ms)
+	RebuildCommonClasses (52ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (33ms)
+	LoadAllAssembliesAndSetupDomain (34ms)
+		LoadAssemblies (61ms)
+		AnalyzeDomain (24ms)
+			TypeCache.Refresh (21ms)
+				TypeCache.ScanAssembly (12ms)
+	FinalizeReload (526ms)
 		SetupLoadedEditorAssemblies (0ms)
 			InitializePlatformSupportModulesInManaged (12ms)
-			BeforeProcessingInitializeOnLoad (172ms)
-			ProcessInitializeOnLoadAttributes (134ms)
-			ProcessInitializeOnLoadMethodAttributes (68ms)
-			AfterProcessingInitializeOnLoad (5ms)
-		AwakeInstancesAfterBackupRestoration (5ms)
+			BeforeProcessingInitializeOnLoad (144ms)
+			ProcessInitializeOnLoadAttributes (117ms)
+			ProcessInitializeOnLoadMethodAttributes (59ms)
+			AfterProcessingInitializeOnLoad (4ms)
+		AwakeInstancesAfterBackupRestoration (4ms)
 AutoLocale: current locale expects 'C' but got 'pt_BR.UTF-8'Launched and connected shader compiler UnityShaderCompiler after 0.01 seconds
 Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 128 unused Assets / (20.8 KB). Loaded Objects now: 742.
+Unloading 128 unused Assets / (20.9 KB). Loaded Objects now: 742.
 Memory consumption went from 102.6 MB to 102.6 MB.
-Total: 7.448810 ms (FindLiveObjects: 0.065137 ms CreateObjectMapping: 0.013582 ms MarkObjects: 7.167774 ms  DeleteObjects: 0.201204 ms)
+Total: 9.686483 ms (FindLiveObjects: 0.054686 ms CreateObjectMapping: 0.011777 ms MarkObjects: 9.427696 ms  DeleteObjects: 0.190829 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 3945.352513 seconds.
-  path: Assets/Scenes/SampleSceneLightingSettings.lighting
-  importAddress: Guid(477cc4148fad3449482a3bc3178594e2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scenes/SampleSceneLightingSettings.lighting using Guid(477cc4148fad3449482a3bc3178594e2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter)LightingSettings: switching bake backend from 2 to 1.
- -> (Import Result ID: '907669e85ccb7e829059485cb1ffb719') in 0.025330057 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8bd733d582e5c201bae5807292ca5087 DependenciesID=1bf7fe45d7947967b08f0b22e9ae272c StaticDependenciesID=5effde9898873b5c42faa9cfe4eddffc 
+  Time since last request: 1573.303741 seconds.
+  path: Assets/BackToMenuButton.cs
+  importAddress: Guid(ae187909a2ec0da4ab8d29ce78c07c66) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/BackToMenuButton.cs using Guid(ae187909a2ec0da4ab8d29ce78c07c66) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '684e99889f97289385d2865240d66f0d') in 0.119666827 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e7d4bcbd4318a10426d053fbb904adee DependenciesID=624e33c7291975124ebeae604d10f8fb StaticDependenciesID=853af6502f0e629bb759c6d88ce0f19e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/LoadingController.cs
+  importAddress: Guid(1b0e350ccd7d215469de9f01e6c34e07) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LoadingController.cs using Guid(1b0e350ccd7d215469de9f01e6c34e07) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ebfbacec96d5743f3550c4a67ebd8de1') in 0.001766954 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5abcbd9b6da3a6f18d61923c16da8683 DependenciesID=abedc084222929e2f99471bc23c85ea5 StaticDependenciesID=16c0bd1c2deec4bab70672536135de93 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000192 seconds.
+  path: Assets/Validacao.cs
+  importAddress: Guid(128cba097b40ce74aab576af266bc9e9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Validacao.cs using Guid(128cba097b40ce74aab576af266bc9e9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '14ee0bd3de4668eab098c59727b46415') in 0.002144067 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=eb07fa140c100ac1413e9382fdf8dc11 DependenciesID=acb89239152ff9ea598e303d303ccd4f StaticDependenciesID=9faef24d5e74e58c605ba94ea1c97f62 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000129 seconds.
+  path: Assets/Planet Earth Free/Materials/Earth4kTexture.png
+  importAddress: Guid(29bd4cac4de86cb41af713a0b6498511) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Planet Earth Free/Materials/Earth4kTexture.png using Guid(29bd4cac4de86cb41af713a0b6498511) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3cd20df87825e19caa2da54220164e5b') in 0.078914483 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=887cfe73d5c3225e9eadbc03bfd75a83 DependenciesID=c1d212a0ed191ebb87917e93a8294b0e StaticDependenciesID=ca9e10496fb8bbed1cbf42620feb2151 
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000058 seconds.
+  path: Assets/Menu.unity
+  importAddress: Guid(9f905a2026b7cfa46a975eddf4a93762) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Menu.unity using Guid(9f905a2026b7cfa46a975eddf4a93762) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '29b2eedb0b4bc07d25d5171ea82ca215') in 0.004186465 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8936f8f6b87ab3942f47faec1c2fbede DependenciesID=6baa50275499f5db223c688efcff87c6 StaticDependenciesID=e8cf91936fd503147922c8eddbb869ea 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000143 seconds.
+  path: Assets/Planet Earth Free/Prefabs/EarthLow.prefab
+  importAddress: Guid(f6f5203ed5ea2204d95508a9c981db2f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Planet Earth Free/Prefabs/EarthLow.prefab using Guid(f6f5203ed5ea2204d95508a9c981db2f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '73c0e0d150582a383fc062fe319b3fcb') in 0.011696226 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0abfb4bc279a80221b8f97ef68761518 DependenciesID=4d77a96ad40170ff447544db6810736a StaticDependenciesID=f0307a95fd17e321b9ef27260f81c6e1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Planet Earth Free/Prefabs/EarthMedium.prefab
+  importAddress: Guid(2f6c5d6ec779606459f39a8773a9fb35) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Planet Earth Free/Prefabs/EarthMedium.prefab using Guid(2f6c5d6ec779606459f39a8773a9fb35) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a0e8290f18168d1d46b52c1a42f072fe') in 0.002417905 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d0a89a2290bee234324442dcd06f4954 DependenciesID=843adb4f877c86ba774fd3c15dde849c StaticDependenciesID=d5c03ad1fcb730bd3a421546e3778621 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Planet Earth Free/Materials/Earth1kNormal.png
+  importAddress: Guid(b9bde0ce2b53f2144852ee95519c5736) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Planet Earth Free/Materials/Earth1kNormal.png using Guid(b9bde0ce2b53f2144852ee95519c5736) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6969c4d223a3671111f1572096b1e11e') in 0.005821763 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6ae577e64ae0f53e05c87d0695744506 DependenciesID=fbb59ad795bb39498fc03f806dc4e7b3 StaticDependenciesID=ecf98297a8797da87089cfe88cb5733e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000064 seconds.
+  path: Assets/New Terrain 3.asset
+  importAddress: Guid(36b3e362209034d48a07e13fef0c2ed0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/New Terrain 3.asset using Guid(36b3e362209034d48a07e13fef0c2ed0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1049ca7bce3f7985616dff6798c2f8a7') in 0.020838944 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4564045f5f9ba9f5d71972a45a18e527 DependenciesID=79ee9d876f4657534c69fc8f6eb21fe1 StaticDependenciesID=28a577e88e745a60467873e44f9c663e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_SDF.shader
+  importAddress: Guid(68e6db2ebdc24f95958faec2be5558d6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Shaders/TMP_SDF.shader using Guid(68e6db2ebdc24f95958faec2be5558d6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2e2717210ff6e7912375b2e766cb2bb4') in 0.009368407 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ca2197a8a6c93a3d15120dfda317bf68 DependenciesID=787429cfb4fb9f39b40dfc1b69334dc6 StaticDependenciesID=8771db9861fa06f24108333646c54570 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000094 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader
+  importAddress: Guid(f7ada0af4f174f0694ca6a487b8f543d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader using Guid(f7ada0af4f174f0694ca6a487b8f543d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f1c9d9bb428785b6b75af0140f06edb1') in 0.003093055 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cce70e4012dc13bb8804c55dc5e6ee96 DependenciesID=99773e395c777bde81b0eefbb8107d9b StaticDependenciesID=0761a2fdd2f913248b5a1a20572050bd 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000075 seconds.
+  path: Assets/Modelos3d/textures/Deimos.jpeg
+  importAddress: Guid(b58a524678ff2de419c466167c220c08) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Modelos3d/textures/Deimos.jpeg using Guid(b58a524678ff2de419c466167c220c08) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6acfefed5abbd9e0a92566e653a1e523') in 0.007268016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ec3da2834289ad4b4af27617a89a5551 DependenciesID=3511b5cb7d42620590fe9da014952dbe StaticDependenciesID=41ca5c2504cb734c388b679ff19b7b4d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000125 seconds.
+  path: Assets/Sprites/cardboarlogo.jpg
+  importAddress: Guid(008f4212dd092d24bb974898f0a7fdae) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/cardboarlogo.jpg using Guid(008f4212dd092d24bb974898f0a7fdae) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd5d00d6532aab42eb31839dc36324390') in 0.011519976 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=78d9d56fe6a6db2582a8d5ccc8dc901f DependenciesID=3b599f709b8f3eade038b0e372268209 StaticDependenciesID=fa11ab1b8e1df0c22019284d0755c44b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/TransicaoAparecerQuandoPerto.cs
+  importAddress: Guid(c7bafecedf068614cbe6e998e1828f69) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TransicaoAparecerQuandoPerto.cs using Guid(c7bafecedf068614cbe6e998e1828f69) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e0954fc8c3b83bc8950f1d942a433e43') in 0.00157869 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c799bcc296be36228806c1eedbd38bed DependenciesID=912456f908cc81fc832ef748a77523d1 StaticDependenciesID=e64c093c8faafdf0e255c7d8355bf2c8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000077 seconds.
+  path: Assets/New Terrain.asset
+  importAddress: Guid(67c84ac1d63db0d4396ab40f0b01d25b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/New Terrain.asset using Guid(67c84ac1d63db0d4396ab40f0b01d25b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6c58eaaceec71393665352334a1698c0') in 0.014091968 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=25cc1fecc9f12fc2031e0e23a255cb7b DependenciesID=9489ec3d0eac7fe7c80ff6df5fb41da5 StaticDependenciesID=27f7c8a9a688954d09042809eab99f12 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000111 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader
+  importAddress: Guid(a02a7d8c237544f1962732b55a9aebf1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader using Guid(a02a7d8c237544f1962732b55a9aebf1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1a0825dd46011057b6c2060e6c8b0652') in 0.003388329 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f744ad2194b5c8dced1794d820ab9903 DependenciesID=7a5267d1f1ba56f5ab884996c4a29410 StaticDependenciesID=fb72d1b7d16a1a2f128e5f8ca0aa45a2 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000116 seconds.
+  path: Assets/TrocarCenaAposTempo.cs
+  importAddress: Guid(2d6cf1daf1e6d8b488e7b9185ed27876) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TrocarCenaAposTempo.cs using Guid(2d6cf1daf1e6d8b488e7b9185ed27876) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '69ec65cfb1815b73c93e9281fc162569') in 0.001455355 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8daf66396ba7196dbaf07dd34121f179 DependenciesID=1613a2338716048448171e0bbc459624 StaticDependenciesID=eb134d16e2191fc5ff040eba1fc45b1d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000075 seconds.
+  path: Assets/Pacote Template URP/Settings/UniversalRP-HighQuality.asset
+  importAddress: Guid(19ba41d7c0026c3459d37c2fe90c55a0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pacote Template URP/Settings/UniversalRP-HighQuality.asset using Guid(19ba41d7c0026c3459d37c2fe90c55a0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '183dcd4a97a127594935380106b7b945') in 0.002028464 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f73d1341002d6928f67e2561834bdc5f DependenciesID=a8b18b5398c55ac0ad620601d1a3ccbd StaticDependenciesID=d813e8c44aaac6bd0b1f96b3c56c2c9b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Stagit/SkyboxEarthPlanets/readme.txt
+  importAddress: Guid(a45c9fa9ef193f649867ea4287057d09) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Stagit/SkyboxEarthPlanets/readme.txt using Guid(a45c9fa9ef193f649867ea4287057d09) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f05f3feb0cb0e81ade52226ab7c38ad7') in 0.001346672 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=84358dfd461d846b67f2009f06020b4c DependenciesID=6427af00b7e5af0bdbeaa5f93e477412 StaticDependenciesID=13179e2ba09c751ab5a4626c2539619e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000082 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader
+  importAddress: Guid(48bb5f55d8670e349b6e614913f9d910) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader using Guid(48bb5f55d8670e349b6e614913f9d910) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3d8d5558d685d3ff9efaa09e0922cde9') in 0.002128495 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f11ec29e2eddf367dee164e60c7ffeec DependenciesID=a5e0443a253cd75a6d8be52c9d34eb84 StaticDependenciesID=8a63685b01358bd36ba45f933860a8ea 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000087 seconds.
+  path: Assets/LuaTerra/Imagens/Sistema Solar/Lua.jfif
+  importAddress: Guid(c0b4b80bcb016ed42b9e14808290ea4c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LuaTerra/Imagens/Sistema Solar/Lua.jfif using Guid(c0b4b80bcb016ed42b9e14808290ea4c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '299571a22991381bbdd1760fb005c94a') in 0.002731849 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e6d8f73a3e24c870c2ed6a5d6000a26f DependenciesID=68124e31216b780540a7f58281487bf1 StaticDependenciesID=c5ed78966b9d5ce48fac5dca48687adc 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000098 seconds.
+  path: Assets/Sprites/80574.png
+  importAddress: Guid(c53fc0560b13d6e4a92540bbb654a8ed) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/80574.png using Guid(c53fc0560b13d6e4a92540bbb654a8ed) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f46e1761182adc461047496aca9e97eb') in 0.006652324 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=871ec6abf2cb725c3af496239b99888b DependenciesID=b120a9e4c0225bdaba70d40ad3c27d0b StaticDependenciesID=664d01c877f56e68c310c7a478dcfdf2 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000083 seconds.
+  path: Assets/Sprites/icon.jpg
+  importAddress: Guid(5c661c4871fdbcd4bafd86c25747b610) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/icon.jpg using Guid(5c661c4871fdbcd4bafd86c25747b610) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9986060b2529d52ba77b11871dc36d18') in 0.006950797 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a64ce13c284efa55fcacf8422a805b73 DependenciesID=18005ac575ff31a64c3b2cb489eb2250 StaticDependenciesID=457e86531f4acc1b3651f2fd4d8642a4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000073 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc
+  importAddress: Guid(d930090c0cd643c7b55f19a38538c162) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc using Guid(d930090c0cd643c7b55f19a38538c162) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'fa82dd40dde65753c9998829d1b0d589') in 0.001845657 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=284e0d544f926537bb3e1eab044c1e88 DependenciesID=e5b5377344a4b33a1f43b87c10a6b825 StaticDependenciesID=4476dd68406f3a14abddd04bb89a3487 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/Planet Earth Free/Models/Planet16128Tris.FBX
+  importAddress: Guid(b82e0d2b8cc9ee64cacfa0b6e51ff1a3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Planet Earth Free/Models/Planet16128Tris.FBX using Guid(b82e0d2b8cc9ee64cacfa0b6e51ff1a3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8acf560b8a5525676764d56fc36b6bd2') in 0.054884275 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a4a3e4c7aa9a56006071118c21f4f72b DependenciesID=58de19523a8e0446586070fd45d1e339 StaticDependenciesID=0cc7f9ef3c064c734bee444d3341d312 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Colisao.cs
+  importAddress: Guid(0400834adf553934baf6b68753fa479a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Colisao.cs using Guid(0400834adf553934baf6b68753fa479a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'abbb59336607199f6c694c312498825d') in 0.001862315 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=46df514e5dd51c5be0801fd7fb1183ee DependenciesID=39d4e465a19faa5610f12f87c58c398d StaticDependenciesID=9c1a7c3ae5b20513e7af47dbb49829da 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000075 seconds.
+  path: Assets/Planet Earth Free/Demo.unity
+  importAddress: Guid(df593a320500c864b944dbe6d9028b42) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Planet Earth Free/Demo.unity using Guid(df593a320500c864b944dbe6d9028b42) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a61a7ec6b78eb0b6430aa6f35da3528b') in 0.0023638 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b9990017cc9c1e3cdfad84ebe45bc969 DependenciesID=c50c7fdec1e16aaf4e196bc3c5cc0516 StaticDependenciesID=683df76f6e9f4354876a55404866b462 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000075 seconds.
+  path: Assets/Modelos3d/textures/deimos2k.jpg
+  importAddress: Guid(9242b636c776b054d8e402fae2e7243b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Modelos3d/textures/deimos2k.jpg using Guid(9242b636c776b054d8e402fae2e7243b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4df4c1cbf86d7f781bfc4d609b727360') in 0.010834993 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9be4c053f66c633c5f30d3ac2d1aec34 DependenciesID=36b494d65569afcc2dc69b72bfa6fb7c StaticDependenciesID=dfc34d8fb33e1eb206c041dad4743e57 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000075 seconds.
+  path: Assets/Pacote Template URP/UniversalRenderPipelineGlobalSettings.asset
+  importAddress: Guid(38b35347542e5af4c9b140950c5b18db) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pacote Template URP/UniversalRenderPipelineGlobalSettings.asset using Guid(38b35347542e5af4c9b140950c5b18db) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8073fd44e544eef4d93106f59177acdf') in 0.002056291 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=26922fcad406179b014b2205d0bf93cb DependenciesID=7e545922acbed5eb15489e088b976f0f StaticDependenciesID=7c339ce3dbedb575b8a5a46e6b630647 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000145 seconds.
+  path: Assets/Sprites/SemSom.png
+  importAddress: Guid(a3fbeb526157f1044b862a8049088e63) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/SemSom.png using Guid(a3fbeb526157f1044b862a8049088e63) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2b4ce45a9385df903c6f6e3206eb8c70') in 0.007134419 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6f46df53db06344b4e0a2ed17f47de3e DependenciesID=3abfc1a3885a4ec88bd70caf3ee315dc StaticDependenciesID=d4ea2c6c408c6f2deef899db8c627e0c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000095 seconds.
+  path: Assets/Pacote Template URP/Materials/Skybox_Mat.mat
+  importAddress: Guid(0ffaa0b7117ba8c47a9d05ae701d4b4d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pacote Template URP/Materials/Skybox_Mat.mat using Guid(0ffaa0b7117ba8c47a9d05ae701d4b4d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8f86a8f6d0016841c8477939b8c2a06c') in 0.019249858 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ca71051defef3762a664e32a83830066 DependenciesID=64301d1525fde77c15c86e430f7f14a8 StaticDependenciesID=33a78d827d121ce892005e0e5146503c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Pontuacao.cs
+  importAddress: Guid(7b34beeac634fa646a588f659e2ee65c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pontuacao.cs using Guid(7b34beeac634fa646a588f659e2ee65c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1a13bcdf927e5707ed5f815b1b50ffe6') in 0.001425981 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=36d42507dfcf6f53e41926e78ed42b39 DependenciesID=68bc073935e2a6cb68c094a1fdf721a1 StaticDependenciesID=ed355151a5088ab45b08bac83cc1a8e7 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000077 seconds.
+  path: Assets/TextMesh Pro/Documentation/TextMesh Pro User Guide 2016.pdf
+  importAddress: Guid(1b8d251f9af63b746bf2f7ffe00ebb9b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Documentation/TextMesh Pro User Guide 2016.pdf using Guid(1b8d251f9af63b746bf2f7ffe00ebb9b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'fe468f73312a38e1d87a3192ae0eb516') in 0.001563852 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3197a29607fa02cd82a90829a051cebe DependenciesID=ee934e0fb3e565e43f29526df62c1eb3 StaticDependenciesID=a71a7e61eb3dc15dd6290d14793492a6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000125 seconds.
+  path: Assets/GerenciadorDeCenas.cs
+  importAddress: Guid(0ac4b6a3107490848b4490c35ac6b6b6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GerenciadorDeCenas.cs using Guid(0ac4b6a3107490848b4490c35ac6b6b6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e0cadb9e12a39625838f203d1e5bfee9') in 0.001885008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f4b8f8507841ebbaec9bf4885b280bc0 DependenciesID=33c2d7ecb0c8091089afab1ac569e9a2 StaticDependenciesID=6465a0d755b67765338673229ea60028 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000061 seconds.
+  path: Assets/Planet Earth Free/Materials/Earth2kTexture.png
+  importAddress: Guid(19dcdc22008309643a435bfa15affdb9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Planet Earth Free/Materials/Earth2kTexture.png using Guid(19dcdc22008309643a435bfa15affdb9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3c9dcb5dfb8de15fca4f56e01b2b8479') in 0.005895092 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=42714ddfd8cb559711a5a599496b66f9 DependenciesID=9e3f9c0530d1513a3f37b9ed650fc5f7 StaticDependenciesID=328499389638287e30dd2198ecd1d2ff 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000062 seconds.
+  path: Assets/Planet Earth Free/Materials/PlanetGlowMaterial.mat
+  importAddress: Guid(3dbe0f991fb96854dae2aeb6ad009828) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Planet Earth Free/Materials/PlanetGlowMaterial.mat using Guid(3dbe0f991fb96854dae2aeb6ad009828) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f3d3ffa4955d8459a87c3465bbffca72') in 0.004288249 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7296aa4e0c9c9eaafec0490abd1f4db8 DependenciesID=1a685876f034e323b915fdd2197115d5 StaticDependenciesID=f96b0fda8e0ebdd61fe1862e08ed63f5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/MovimentoDoJogador.cs
+  importAddress: Guid(5c102ea2ee91d9a4c966e090d17ccd2a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/MovimentoDoJogador.cs using Guid(5c102ea2ee91d9a4c966e090d17ccd2a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '456feed8a38df751e39e585cc19eb3ac') in 0.0025166 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=12e307393b548469acbebe5d46df3c29 DependenciesID=c14c4bca75c0bcaa5ae856d4c14b8149 StaticDependenciesID=dbdcc897ebb4c058bc7cf778f3caaa4c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000135 seconds.
+  path: Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt
+  importAddress: Guid(381dcb09d5029d14897e55f98031fca5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt using Guid(381dcb09d5029d14897e55f98031fca5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ce3cbd45d8a10bde7e29c7dc1be1a050') in 0.001735294 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f14c1bb595f91e2c4c48e541c1889443 DependenciesID=451b2675cf43b1ec7cae193a7c70834b StaticDependenciesID=6a049bbf41b203b01ff8bd709387c1da 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000075 seconds.
+  path: Assets/Modelos3d/source/deimos.fbx.fbx
+  importAddress: Guid(2e384d4a469d2df449b70f1ace64ac9b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Modelos3d/source/deimos.fbx.fbx using Guid(2e384d4a469d2df449b70f1ace64ac9b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c2d5a80f924d9d050036feb823fb8761') in 0.074840747 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2a06ac9b73ba79afbc4605e38c512eee DependenciesID=8a7d60976c65a2bf64bb4f76e2c38913 StaticDependenciesID=233607dbeec7148124086216ff77f0ae 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 28
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_Sprite.shader
+  importAddress: Guid(cf81c85f95fe47e1a27f6ae460cf182c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Shaders/TMP_Sprite.shader using Guid(cf81c85f95fe47e1a27f6ae460cf182c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6dcd80934f9c4a6c65e18c7aeda73db8') in 0.003373502 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8a4417473a3b04286a03755c7f8e2ed0 DependenciesID=47d636b63f9bfa7bbda621d706978033 StaticDependenciesID=6948a6ad3e0359722037e2097102bcb4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000075 seconds.
+  path: Assets/Sprites/pngegg.png
+  importAddress: Guid(6cbdd19b2ec9aff4dabb1c397c276c3a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/pngegg.png using Guid(6cbdd19b2ec9aff4dabb1c397c276c3a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e49a4e37fda1dbf8afb84e3c1c4af461') in 0.010319047 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f55b4781997eaa3c46f0d3423c09bca9 DependenciesID=89156d8ee5e126fb4a516c1887f6ccdd StaticDependenciesID=b36908818d013cb4c7495adfe470b0d6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000052 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader
+  importAddress: Guid(14eb328de4b8eb245bb7cea29e4ac00b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader using Guid(14eb328de4b8eb245bb7cea29e4ac00b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b25608176305a4241f5348e3c0cf01f7') in 0.002855223 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b59b808b8e79f72e33b9eee88101a41b DependenciesID=4308eea8136e7e7db83bd7bb8f113f45 StaticDependenciesID=0921fc1ac28c6e7320632308263338f7 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000064 seconds.
+  path: Assets/Gravidade.cs
+  importAddress: Guid(433f033fba2dd4f488dd8dd1aae4ee92) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gravidade.cs using Guid(433f033fba2dd4f488dd8dd1aae4ee92) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '11d878a9f253b52d493c53e6368b61ac') in 0.001455777 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7b3448cae8b349c1a553b19c1f049f7a DependenciesID=7c9d16884a8c23119889a33c1c9e357e StaticDependenciesID=d2037b2dcd6055cf2fe5a5011aa219ff 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000108 seconds.
+  path: Assets/Planet Earth Free/Materials/SkyboxMaterial.mat
+  importAddress: Guid(f0742823962d31b4ebfa4be9309ddd4e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Planet Earth Free/Materials/SkyboxMaterial.mat using Guid(f0742823962d31b4ebfa4be9309ddd4e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1627c874c6a4fcb76102a68ab8d6c981') in 0.006096634 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9e22f482d66b500057524dd16696ddd2 DependenciesID=d6e965a0e81e8c945d0e67aaa8b9709a StaticDependenciesID=951c96bdc2a53c67d8538cbad783ee89 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Planet Earth Free/Models/Planet960Tris.FBX
+  importAddress: Guid(d918e1286969e1740b2daa8c7eb5bcac) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Planet Earth Free/Models/Planet960Tris.FBX using Guid(d918e1286969e1740b2daa8c7eb5bcac) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '84106f101455c2de771f3d2e4c0e62e2') in 0.008356089 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fe599ba40f9337556c90b2314f1c566f DependenciesID=13ecc0e9c2272538d1e41b90deca4238 StaticDependenciesID=fde1e591f3204a99d8634e6306562ee0 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/XR/Settings/XRSettings.asset
+  importAddress: Guid(6723cc8a877302d45b65d1d910fd044e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/XR/Settings/XRSettings.asset using Guid(6723cc8a877302d45b65d1d910fd044e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3280a1065bfb899305780e4be361fe13') in 0.001128825 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=38907e7b16805812a1ae677ffe8273d7 DependenciesID=884742f68847d7eb242cba5c2d05f78c StaticDependenciesID=46a41688d9727db07378a495ae95eb49 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000065 seconds.
+  path: Assets/TextMesh Pro/Resources/TMP Settings.asset
+  importAddress: Guid(3f5b5dff67a942289a9defa416b206f3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Resources/TMP Settings.asset using Guid(3f5b5dff67a942289a9defa416b206f3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '400fafd58289310f2ec66474a4cc665a') in 0.001641465 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fbbf19eda5229331460149b3d6021ece DependenciesID=190362bdc9d142df9ac5399709c8ffe9 StaticDependenciesID=2044f654162431d3a5f6873acdb30ad8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000073 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader
+  importAddress: Guid(128e987d567d4e2c824d754223b3f3b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader using Guid(128e987d567d4e2c824d754223b3f3b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '04060a3b2fb294291f7a916de90233b4') in 0.002968749 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9c3f40c5221d9a4e22e95c02bf544b2c DependenciesID=ccacf9d4671a8a491ecfaeb3b29fd8a6 StaticDependenciesID=47c1e551f1db4b320ed3f9256994acd4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/timer.cs
+  importAddress: Guid(784d975d83140f64eb3d5166b11051a3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/timer.cs using Guid(784d975d83140f64eb3d5166b11051a3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '93abbf4f3147c917e43d4c3a924963dc') in 0.001394757 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8171d400ce7a50c66062c4c5d36b89de DependenciesID=aed0e241bab2239866a1561e1566f751 StaticDependenciesID=601323f57c5a7114bfd48c98de3b8728 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000085 seconds.
+  path: Assets/CameraRotation.cs
+  importAddress: Guid(2c3b7a76e52375b42b5a336262d1745c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CameraRotation.cs using Guid(2c3b7a76e52375b42b5a336262d1745c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0be3eba8ba0f9786cc1ed95fff2b68da') in 0.001584633 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1f42bfb1e9d0f679efb31a7119584734 DependenciesID=b2c5717fd644cc1b28ed48e9116d866f StaticDependenciesID=cfa314587c14e68db525b02487d32833 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000102 seconds.
+  path: Assets/Scripts/SimpleCameraController.cs
+  importAddress: Guid(be76e5f14cfee674cb30b491fb72b09b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/SimpleCameraController.cs using Guid(be76e5f14cfee674cb30b491fb72b09b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a0fc49da1a95d114a0101e7923e1f537') in 0.002931441 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0953b72ee5248d9f170119a25a357f8c DependenciesID=95abb38aa4ad14dde60817508e6c36da StaticDependenciesID=89c5f5a9598ebd2b27c55a58b085bcea 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000085 seconds.
+  path: Assets/Pacote Template URP/Presets/AudioStreaming.preset
+  importAddress: Guid(86bcce7f5575b54408aa0f3a7d321039) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pacote Template URP/Presets/AudioStreaming.preset using Guid(86bcce7f5575b54408aa0f3a7d321039) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b493631d4863c228123294edc72bbe20') in 0.003693886 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4dd28ebc46f2518a5773f113106b7b97 DependenciesID=81a597e5cc2d15c71335b481f42f8ade StaticDependenciesID=3cf5f03f12feef377741c413d3334e0e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/TextMesh Pro/Sprites/EmojiOne.png
+  importAddress: Guid(dffef66376be4fa480fb02b19edbe903) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Sprites/EmojiOne.png using Guid(dffef66376be4fa480fb02b19edbe903) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0cc4342fdcd955f4e0b4a96e7040066b') in 0.005630523 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=04a1b6c598b6a38c54c5519444aa707b DependenciesID=3447dd9fec31a95337d6d64f2855dba9 StaticDependenciesID=712d0021f4fff3d54e8324d26bcf68a1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.158354 seconds.
+  path: Assets/LuaTerra/Imagens/Sistema Solar/Lua.jpg
+  importAddress: Guid(688b14f76c3cb2d40b19151a8173f5a3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LuaTerra/Imagens/Sistema Solar/Lua.jpg using Guid(688b14f76c3cb2d40b19151a8173f5a3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '27194149618062ce760a05bce4f6f860') in 0.005108456 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=87b983cc1ac4f6d3f0aa825af61a3965 DependenciesID=c84ed6904b06da09cc6bbe4fb7fbaeea StaticDependenciesID=858923783676f58edcd5edd00d5aeeeb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000071 seconds.
+  path: Assets/Pacote Template URP/ExampleAssets/Prefabs/WorkshopSet.prefab
+  importAddress: Guid(a87f0180d46fd334b9025d0314a0dc70) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pacote Template URP/ExampleAssets/Prefabs/WorkshopSet.prefab using Guid(a87f0180d46fd334b9025d0314a0dc70) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '12b3603e5032b81e89edd137d5ce9d0a') in 0.003754063 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c457c19295e83c5ff0ca78d69373dbd0 DependenciesID=b2fa7123791b07b7b462d21ffc8f4fb2 StaticDependenciesID=46fc536e928f73d9de523787929a675e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 30
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Pacote Template URP/ExampleAssets/Materials/Plastic_Ridges_Mat.mat
+  importAddress: Guid(c05de7c865075334786e6a47a543af72) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pacote Template URP/ExampleAssets/Materials/Plastic_Ridges_Mat.mat using Guid(c05de7c865075334786e6a47a543af72) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f9ef5ab522d653621a877e928d310563') in 0.005366975 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=065774dde5cca89cfa790efaa4e1a3cd DependenciesID=bc6d33ad96de4b5c2e6b679dc840ac39 StaticDependenciesID=27f43954e9a1a6b53e8aee9a7420f286 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000095 seconds.
+  path: Assets/Pacote Template URP/ExampleAssets/Models/safetyhat_low.fbx
+  importAddress: Guid(9d0d902f71acfe646a46cb625f815a49) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pacote Template URP/ExampleAssets/Models/safetyhat_low.fbx using Guid(9d0d902f71acfe646a46cb625f815a49) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '99b744f1c8cfd2ffcb620e572f03b560') in 0.009437709 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9e6a306ef091661696b6b2503005a69b DependenciesID=c0ae79d51c76e1de6554d0d58cc7e08f StaticDependenciesID=b63c4044408d615f25447d044eeff2f1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Pacote Template URP/ExampleAssets/Models/paintbucket_low.fbx
+  importAddress: Guid(b451a052397f03c4f8a04d915d1c0492) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pacote Template URP/ExampleAssets/Models/paintbucket_low.fbx using Guid(b451a052397f03c4f8a04d915d1c0492) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '142e82e05bcdf90b4316b32721603a81') in 0.011030231 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4128f1cd336d3d2ed4681fc67c942b8f DependenciesID=c393028c49341ed4e4e2deb15c76479b StaticDependenciesID=25ead2c33d5cbfb9ff9b5648c5d3ce8d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 23
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000069 seconds.
+  path: Assets/Pacote Template URP/ExampleAssets/Prefabs/Workbench.prefab
+  importAddress: Guid(8850d132797ff49298ba781e8e1c9bfe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pacote Template URP/ExampleAssets/Prefabs/Workbench.prefab using Guid(8850d132797ff49298ba781e8e1c9bfe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e43da0a8243b630d68e37555f3d849dd') in 0.009131975 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=88b4371d1b38b412438037ace23468e0 DependenciesID=3ba156c509cad6ae23b02d80003598b5 StaticDependenciesID=1d1f3b43156e0a2a007eb844be322089 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 91
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Modelos3d/terreno marte/textures/material_diffuse.jpg
+  importAddress: Guid(49f4417d0519a20459cc9919f0e2535c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Modelos3d/terreno marte/textures/material_diffuse.jpg using Guid(49f4417d0519a20459cc9919f0e2535c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '81d8f46644f4de7214850f41421bcefc') in 0.012647692 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2e30a628d6d71244a1be054b11ffc52d DependenciesID=87cd633c535004da5869180070e998a0 StaticDependenciesID=359524d0e891636d3d45fe66f84d99a3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000068 seconds.
+  path: Assets/Modelos3d/Shuttle/textures/New Material.mat
+  importAddress: Guid(b6c91ba0ce2d67e45b47084ce5cabbea) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Modelos3d/Shuttle/textures/New Material.mat using Guid(b6c91ba0ce2d67e45b47084ce5cabbea) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'dd1b5be850cc79133c889106316ad3b8') in 0.003826586 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4a840ca0c1ee2aaa6ba6d520f5d40598 DependenciesID=3a4dc6a335455d29e50a486a0e604674 StaticDependenciesID=45d0eda2dbf5e512c5e4300a66e142aa 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000067 seconds.
+  path: Assets/Pacote Template URP/ExampleAssets/Materials/Strap_Mat.mat
+  importAddress: Guid(81c1860e7800e5340bf8a54c565ba9ea) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pacote Template URP/ExampleAssets/Materials/Strap_Mat.mat using Guid(81c1860e7800e5340bf8a54c565ba9ea) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'bec5627f6aaecd1c1f65304edeb0abe3') in 0.002248568 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=55db770262e81fa79fbe01ccb308e912 DependenciesID=b9ed53e768a443cd1c651ee76231ded1 StaticDependenciesID=84e2d00d2cf5fd796e316c4cfd09b642 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000070 seconds.
+  path: Assets/LuaTerra/Imagens/Sistema Solar/netuno.jpg
+  importAddress: Guid(079d36ea596220f42932dd891296af48) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LuaTerra/Imagens/Sistema Solar/netuno.jpg using Guid(079d36ea596220f42932dd891296af48) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd336add828269dc8a27f1acc4f379a27') in 0.008264888 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9be6cf5f83cbe96ae79c33dcff8b3c61 DependenciesID=559dd9096080c6242fa26142b2ab94ff StaticDependenciesID=7decfcc3ebc035604b4d4a0df2837c4a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000074 seconds.
+  path: Assets/Modelos3d/Skydome/textures/TerraSkybox.mat
+  importAddress: Guid(5ceb941824314cc4e95988c8ad8f739c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Modelos3d/Skydome/textures/TerraSkybox.mat using Guid(5ceb941824314cc4e95988c8ad8f739c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'cc206797d9f0e986bbd4c33c30198ec2') in 0.00644879 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f30cfca5af1978b72107b1089fa5858f DependenciesID=5baabd4c874b59a4d9ef716320f009b7 StaticDependenciesID=ea1ad871367876303e3f89cf2cf19bba 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000088 seconds.
+  path: Assets/Modelos3d/Shuttle/textures/ShuttleDiffuseMap_.jpg
+  importAddress: Guid(71d32b9282947ec47a41ae13cb2b4818) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Modelos3d/Shuttle/textures/ShuttleDiffuseMap_.jpg using Guid(71d32b9282947ec47a41ae13cb2b4818) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0a23a4b9de1799b8f9998c8df06fde2d') in 0.010186656 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=effcf54b8023079ad1079eb7186cb987 DependenciesID=b683fe4bda8af316d4eed5d01f0c87ef StaticDependenciesID=42bd282c6c827ef937db621a4babb629 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/Modelos3d/CArro/source/Sportscar_Contest.rar
+  importAddress: Guid(4a18e16f51a53544088803abd982b0a4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Modelos3d/CArro/source/Sportscar_Contest.rar using Guid(4a18e16f51a53544088803abd982b0a4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7034a7408fb543bad8a271e1213b167d') in 0.002329598 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c3ad944c96cdf68379a5c24bab30290d DependenciesID=e63ba4e97df1114f0bc551426afb0085 StaticDependenciesID=052f1c54b9024a2d170ac815d4defb75 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000094 seconds.
+  path: Assets/Pacote Template URP/ExampleAssets/Models/hammer_low.fbx
+  importAddress: Guid(68a66fb5a71f8204a8dcb613c97d1fa8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pacote Template URP/ExampleAssets/Models/hammer_low.fbx using Guid(68a66fb5a71f8204a8dcb613c97d1fa8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'be86b1bdd0d96ddb24ba4efd789937cf') in 0.009680376 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f9bea2e74b1bbcbf5402c21996b979cc DependenciesID=2faa1e17b41508cd87cc987ccef065fa StaticDependenciesID=3145012a5eaef7ebd8712f2fc0f5869b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000090 seconds.
+  path: Assets/Modelos3d/rover/textures/New Material 1.mat
+  importAddress: Guid(8a3a3bf1280f59d4cb7643cd7b3c5e10) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Modelos3d/rover/textures/New Material 1.mat using Guid(8a3a3bf1280f59d4cb7643cd7b3c5e10) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b178710e5dfaffd174ecca106a0b97e2') in 0.003262602 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4bda1f7ba5f31b63876d4116e8a99c74 DependenciesID=e7770b2a41df4450869da24bae40f446 StaticDependenciesID=1b80d6ba449d5ae01916e2446bf8f1ca 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000107 seconds.
+  path: Assets/Modelos3d/satelite/Materials/paneles-solares-ips-80.mat
+  importAddress: Guid(23089b3260b7bc9448f8851749131a6f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Modelos3d/satelite/Materials/paneles-solares-ips-80.mat using Guid(23089b3260b7bc9448f8851749131a6f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f51ab968a1683d043eb97d6bbab8c016') in 0.002967995 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c8d384ab441e6710f936bd2b3e61ea97 DependenciesID=2ebd8158fe9475332af6f9ece3139b1e StaticDependenciesID=bf0f0806fda067f4edcc10c8529c553f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000058 seconds.
+  path: Assets/Modelos3d/Skydome/source/space HDRi free1.glb
+  importAddress: Guid(d90844d40ebac094bb7e5d9de3d2526f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Modelos3d/Skydome/source/space HDRi free1.glb using Guid(d90844d40ebac094bb7e5d9de3d2526f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b81e3b79358aecc2cf99264438e74480') in 0.001483016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b1a364e71558b5943decbd87a3e42244 DependenciesID=34b47d37549c81dcb8ffc8e190e69e88 StaticDependenciesID=ab0e1fc697ee270130f504877ab18211 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000085 seconds.
+  path: Assets/Pacote Template URP/ExampleAssets/Materials/Plastic_White_Mat.mat
+  importAddress: Guid(6cfe423139c361a459da7ed9831d4b1c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pacote Template URP/ExampleAssets/Materials/Plastic_White_Mat.mat using Guid(6cfe423139c361a459da7ed9831d4b1c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '35f877a4255e71cc9c0ca7d06d567ad9') in 0.002361461 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=221f5e710b12b936faf0484d6d91316c DependenciesID=e9e74126614fd5a197352a03476b2d0c StaticDependenciesID=e1ab9df775017e088aa4c07763dc854e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000099 seconds.
+  path: Assets/LuaTerra/Imagens/Sistema Solar/Nuvens.jpg
+  importAddress: Guid(748836caafc48c04c98d3379e58f540f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LuaTerra/Imagens/Sistema Solar/Nuvens.jpg using Guid(748836caafc48c04c98d3379e58f540f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2948c1533c37b9e0470b3e111696aa81') in 0.008862891 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f40ee8b4872c12d0bf8d2c49f4736866 DependenciesID=4d1cbab7574fa0e07db1ced99abcba72 StaticDependenciesID=88d373fa4e18188d724b5e6f476c0b9c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000222 seconds.
+  path: Assets/LuaTerra/Imagens/Sistema Solar/fundo_sistemasolar.jpg
+  importAddress: Guid(144acd589478ca64193765271042bd8c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LuaTerra/Imagens/Sistema Solar/fundo_sistemasolar.jpg using Guid(144acd589478ca64193765271042bd8c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'dd22d8d45290864b10c67e3744f1151d') in 0.006024484 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1dd67fa6101be20c73bf0797078ea0e7 DependenciesID=d928f6f867d8f3823419e6e76cca526a StaticDependenciesID=d3112980e384dcba7fa25e6f542e2fc7 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000070 seconds.
+  path: Assets/Pacote Template URP/ExampleAssets/Models/ConstructionLight_Low.fbx
+  importAddress: Guid(e3ae06a3979f53046aa05330d69de1fa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pacote Template URP/ExampleAssets/Models/ConstructionLight_Low.fbx using Guid(e3ae06a3979f53046aa05330d69de1fa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c2c89916812b9156a65068c50e93a343') in 0.012524784 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ebee5002dadf32b55ddf2b23992e5e9e DependenciesID=05cb86e3cb1269709a241a1897c86f27 StaticDependenciesID=2a65141b9045dca8e7e508d20cca406b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/LuaTerra/Imagens/Sistema Solar/urano.jpg
+  importAddress: Guid(805bc123ee5ab7b44ac4f6e61ce481b9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LuaTerra/Imagens/Sistema Solar/urano.jpg using Guid(805bc123ee5ab7b44ac4f6e61ce481b9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '376253b6b3554c94277a72786b49dfe1') in 0.007612873 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b9898f84f715772fd130d93a76b71194 DependenciesID=54f701f58f7c023c2b77ef678ad6c39f StaticDependenciesID=e03e1404fd0c4e26429615b474c5a881 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000124 seconds.
+  path: Assets/Modelos3d/Ball/textures/Diffuse.png
+  importAddress: Guid(9d6a8c378eaf8fd4092f7a3728e7d20e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Modelos3d/Ball/textures/Diffuse.png using Guid(9d6a8c378eaf8fd4092f7a3728e7d20e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c818b4fbcca3206cd6aa3e0742e1f37d') in 0.021204051 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=54dbc66d3b9a524ced8f3ee2d18e1ae8 DependenciesID=d645367e53d01288b0501369cb3d76f9 StaticDependenciesID=013706adddfc17912487b638ef6543d5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Pacote Template URP/ExampleAssets/Models/Workshop_Set.fbx
+  importAddress: Guid(47616bd0cda748d4cbedcfc908506b9d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pacote Template URP/ExampleAssets/Models/Workshop_Set.fbx using Guid(47616bd0cda748d4cbedcfc908506b9d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5dd5084fec9f7e4a9bae309ccb60cda5') in 0.020882565 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=21f291269ad12a2f9a8a52a7e3a6bbc9 DependenciesID=39ddd47fb9ca2d87fe2cc20c4e7bc912 StaticDependenciesID=2e299d64cfffa282a828443b96ad9643 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 35
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/LuaTerra/Imagens/Sistema Solar/venus.jpg
+  importAddress: Guid(50b891f516cd798468c578bd24851409) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LuaTerra/Imagens/Sistema Solar/venus.jpg using Guid(50b891f516cd798468c578bd24851409) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '78bd840b29f1e3d2289992f3d78d85b0') in 0.005444322 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=eec0b24ec2d273a74e930ad943ee25da DependenciesID=8e69267ba021a2a8cd6f9fe61b373c41 StaticDependenciesID=03b987e5dd3470b273b5bdbc29637bf5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000070 seconds.
+  path: Assets/Modelos3d/rover/textures/Rover_1002_Metallic.png
+  importAddress: Guid(0a370428c258b7b46858b44a73a6d4d5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Modelos3d/rover/textures/Rover_1002_Metallic.png using Guid(0a370428c258b7b46858b44a73a6d4d5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '337608903c65f7dfe8e4a9a5f7d36a6d') in 0.00752717 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=40e51c2e769f5a39029c51ff330b0067 DependenciesID=09c20aef56867c979fb3bebea7ddd0ec StaticDependenciesID=74d385cd1a59b0604d1f038a38b6fe03 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000120 seconds.
+  path: Assets/Modelos3d/rover/source/Rover.zip
+  importAddress: Guid(75509d17157de8140994390f2d56a5bd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Modelos3d/rover/source/Rover.zip using Guid(75509d17157de8140994390f2d56a5bd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '27881457f5eea5881b6c1ef5029c1d37') in 0.001635702 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3438efde8c019bc79d1b8f0e1ad96b7e DependenciesID=2f6b1bba2d26d10d48f8a63c09ab97cd StaticDependenciesID=a956cf2abea23e7e9ca3e5f0d46d2c81 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000103 seconds.
+  path: Assets/LuaTerra/Imagens/Sistema Solar/marte.jpg
+  importAddress: Guid(586e0e08fefee274ea2d21be561c5c1f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LuaTerra/Imagens/Sistema Solar/marte.jpg using Guid(586e0e08fefee274ea2d21be561c5c1f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ebd58186fa37d5383759c7439c62fae2') in 0.005964207 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=18fc0f32f4d08f0d3a7794c8a5668063 DependenciesID=81ee195e9d0abe4abd569d8cfca174d2 StaticDependenciesID=ea412a042037e610bb7a2d73fed96455 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000061 seconds.
+  path: Assets/Pacote Template URP/ExampleAssets/Materials/Plastic_Rough_Mat.mat
+  importAddress: Guid(a5aaee4111611af43b5abbff184fe5fa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pacote Template URP/ExampleAssets/Materials/Plastic_Rough_Mat.mat using Guid(a5aaee4111611af43b5abbff184fe5fa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'fb9d7bd30402458283feeddaec5e426f') in 0.003032127 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ebc9d6850d2a605cc3f167364af15ab7 DependenciesID=06cfc1052e045f5f88a45bb8aa64146b StaticDependenciesID=327a86931903f3703278d1d8bf8eeef4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000052 seconds.
+  path: Assets/Modelos3d/Ball/textures/Diffuse_AO.png
+  importAddress: Guid(4e7fcb28d827cbc48b13c1c22cfa431f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Modelos3d/Ball/textures/Diffuse_AO.png using Guid(4e7fcb28d827cbc48b13c1c22cfa431f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7bd652a1cbc727e02797a80e227d97af') in 0.009570785 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4bb577c11cb01ae58948a376a52dd44a DependenciesID=adcdc2a961434d3f3f3cedc89d8797bb StaticDependenciesID=188a45202b91278b9319da05f92ebc04 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000269 seconds.
+  path: Assets/Modelos3d/rover/textures/Rover_1002_BaseColor.png
+  importAddress: Guid(fc302c3b197647c42b65ea958b5d0d19) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Modelos3d/rover/textures/Rover_1002_BaseColor.png using Guid(fc302c3b197647c42b65ea958b5d0d19) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6cf0f56b8e28b79400a2b56dcb054022') in 0.008898061 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=993c12dcabb2862ab374b7c8b2371369 DependenciesID=9ee7f979e0bd0c927e8c5777a38eb41a StaticDependenciesID=51ea31cfb72a2ba026854f8c5e9adf7e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/Pacote Template URP/ExampleAssets/Materials/Hammer_Mat.mat
+  importAddress: Guid(4efcffd7ae23f1e41943fd914b18da10) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pacote Template URP/ExampleAssets/Materials/Hammer_Mat.mat using Guid(4efcffd7ae23f1e41943fd914b18da10) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '56945ee697dd16cf34597e42fd261139') in 0.002401475 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c23356206cdf7998eb4fc735c56c4f54 DependenciesID=24d85e1f54136d126c41f7513e2b7d6a StaticDependenciesID=0e914e3a22508d507faa333d4bc31bc3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000103 seconds.
+  path: Assets/Modelos3d/Ball/source/Cheap Soccer Ball.rar
+  importAddress: Guid(81b5ae9aa5bb3514a92cde9b7de273e8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Modelos3d/Ball/source/Cheap Soccer Ball.rar using Guid(81b5ae9aa5bb3514a92cde9b7de273e8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '670bc4f31d774c8bc6bc2a7da08c8dd6') in 0.001895518 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b1ddcc2586ba200d9714ef3f116589a2 DependenciesID=3864a1a69edb6f454ec685f30db054fe StaticDependenciesID=30e16c17e2be146069b33a640b436b37 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000155 seconds.
+  path: Assets/Pacote Template URP/ExampleAssets/Prefabs/ConstructionLightLow.prefab
+  importAddress: Guid(bf0a225a9ff184f2789f3036faaa9150) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pacote Template URP/ExampleAssets/Prefabs/ConstructionLightLow.prefab using Guid(bf0a225a9ff184f2789f3036faaa9150) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2bf3ea7c82ae454ff830f3aaa0910ae2') in 0.002695051 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=071d86590bc3739b06b1d1ed39dda6e0 DependenciesID=b0670d38b3763725e5fd6bd0f106975a StaticDependenciesID=054b1028834999d2945d13b456bbeda2 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 22
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Pacote Template URP/ExampleAssets/Materials/DryWallPainted_Mat.mat
+  importAddress: Guid(9b8eadc4de0544646b75ddcc43f8fd06) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pacote Template URP/ExampleAssets/Materials/DryWallPainted_Mat.mat using Guid(9b8eadc4de0544646b75ddcc43f8fd06) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b85fbeca344e595cd12cfd84178cc70c') in 0.00249592 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ff7a6a96b607c2020cc3ca615726a278 DependenciesID=48065a1ecdf8aacb685487a7e666a445 StaticDependenciesID=597072f19abddd133d7313bae00eb4fc 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000101 seconds.
+  path: Assets/Modelos3d/terreno marte/textures/material_normal.jpg
+  importAddress: Guid(c10cc1cb87e140a42ba05aef250e69ff) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Modelos3d/terreno marte/textures/material_normal.jpg using Guid(c10cc1cb87e140a42ba05aef250e69ff) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '580339d3a00b55af1e8f29f56f1e9600') in 0.015100595 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=02efb167a0d43c7ae1b0fd44c4329d3a DependenciesID=58a226a33a3591c877ff949cd13b6035 StaticDependenciesID=8663dd9931ff892b5f464101a762a242 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000096 seconds.
+  path: Assets/Modelos3d/rover/textures/New Material 2.mat
+  importAddress: Guid(1089c290c35d6e54398dd801731fe48a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Modelos3d/rover/textures/New Material 2.mat using Guid(1089c290c35d6e54398dd801731fe48a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '82fe01d38ca07ac4facd7d166cea3def') in 0.003602054 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=734b1ed75f199b64451146d01355a511 DependenciesID=b7de7ad701d9e32ca9fff374370fa931 StaticDependenciesID=1e23109074f6d0fd58b1755715e86540 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/LuaTerra/Imagens/Sistema Solar/sol.jpg
+  importAddress: Guid(4e1a0747d5866444982f72fb0b5de57b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LuaTerra/Imagens/Sistema Solar/sol.jpg using Guid(4e1a0747d5866444982f72fb0b5de57b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4204d37234aefcdbc2cc9a7e33338b07') in 0.007491814 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5509c5b77de8d78d30ffcbee73cbbc04 DependenciesID=7887ee133e6bd5a71c780a7c3ff7a343 StaticDependenciesID=caf2f396389a1c1071ce5f4a19973d34 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000134 seconds.
+  path: Assets/Pacote Template URP/ExampleAssets/Materials/Metal_Simple_Mat.mat
+  importAddress: Guid(a0427cf339e5891468d5f2b433b2d44a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pacote Template URP/ExampleAssets/Materials/Metal_Simple_Mat.mat using Guid(a0427cf339e5891468d5f2b433b2d44a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ac631eb4e2f8ed6a369ccf2c392943fa') in 0.002592297 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5b5afd5139fa7694c7cedae9b1a3c25d DependenciesID=e991a071a89db42608315a4b3d7ed83b StaticDependenciesID=6b2083b1d027abd7b6e22e887c32ac82 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000135 seconds.
+  path: Assets/LuaTerra/Imagens/Sistema Solar/TerraCNuvem.jpg
+  importAddress: Guid(e5241a05c8860fd46b33342344c77224) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LuaTerra/Imagens/Sistema Solar/TerraCNuvem.jpg using Guid(e5241a05c8860fd46b33342344c77224) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '30563b7959d38d7dda2a7e9eb406d786') in 0.006689727 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3f06eb6bc47b6afcbf1757402b6d4073 DependenciesID=94b75ccba4afe62aa6df27a4cbae027e StaticDependenciesID=02c55eba2d97c770492fc33cf932039c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000071 seconds.
+  path: Assets/Pacote Template URP/ExampleAssets/Materials/LightBulb_Mat.mat
+  importAddress: Guid(ec739259ec61f5d4ba3ed6d34fd802a6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pacote Template URP/ExampleAssets/Materials/LightBulb_Mat.mat using Guid(ec739259ec61f5d4ba3ed6d34fd802a6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a38124ba33d1409aba9b7817e88d4382') in 0.002584177 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ae9fbd8c4b116205c579a5b638ccf178 DependenciesID=6465bd974bd7515269b8b92ae1440bf8 StaticDependenciesID=7d2fa31c8dfb72e3cc9a2b4e2b88bbd5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/Modelos3d/satelite/textures/paneles-solares-ips-80.jpeg
+  importAddress: Guid(49611d76614437d4db9a947562dec04f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Modelos3d/satelite/textures/paneles-solares-ips-80.jpeg using Guid(49611d76614437d4db9a947562dec04f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3a1c8b1d4d6f8591ebf806267ffdc609') in 0.006304906 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=67ea548e61ee7b1290dd7cb9bd7f9962 DependenciesID=f60229ba203fcd2d70f91e614a8e1799 StaticDependenciesID=3f135773f054c59f3e7ad2bcb087fed1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000057 seconds.
+  path: Assets/LuaTerra/Imagens/Sistema Solar/Mercurio.jpg
+  importAddress: Guid(657d7140abf671348bee3636058130ff) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LuaTerra/Imagens/Sistema Solar/Mercurio.jpg using Guid(657d7140abf671348bee3636058130ff) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8490c29a89893f12724720cf4f8147b3') in 0.008099381 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4136725bd921c3f041f8547e098ea751 DependenciesID=e13317c93fd017a6a8c6b5b9da909a16 StaticDependenciesID=fe0ab0b7a8e523f3ba93e64233e27abc 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000082 seconds.
+  path: Assets/LuaTerra/Imagens/Sistema Solar/saturno.jpg
+  importAddress: Guid(3087f11c548918b4c937b744502bee7a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LuaTerra/Imagens/Sistema Solar/saturno.jpg using Guid(3087f11c548918b4c937b744502bee7a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1270b9149f4c8b4425b0eee8e9ad1ee9') in 0.007274229 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3de0e37f6920cdebe54dacb729e55e4c DependenciesID=17ca8170de6174d97fdb294af04e3a9d StaticDependenciesID=a2d440c2730323d6eebe1d49bae4f8c3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000074 seconds.
+  path: Assets/Modelos3d/Ball/textures/Diffuse_Normal.png
+  importAddress: Guid(c30f59aa7ef0e04479da5157d9a02581) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Modelos3d/Ball/textures/Diffuse_Normal.png using Guid(c30f59aa7ef0e04479da5157d9a02581) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '409332d1a5e5f9cf577d004b7b32130f') in 0.008704716 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4b5434b6799754c1782ed86bafa890b2 DependenciesID=86d6b9a57474676505cfe0e86e97a36a StaticDependenciesID=bd5074d45fa0486dc53327a112b9f7b6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000088 seconds.
+  path: Assets/Pacote Template URP/ExampleAssets/Shaders/Paint1G_WAnim_Shader.shadergraph
+  importAddress: Guid(5e5eca56e1993e741b41ac9c687d01a5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pacote Template URP/ExampleAssets/Shaders/Paint1G_WAnim_Shader.shadergraph using Guid(5e5eca56e1993e741b41ac9c687d01a5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'fe37dd433d4d571c441d59b117d871f7') in 0.001911048 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4d59b165b052aa228df32ea4b0917ecf DependenciesID=bf4aba7b9f9b171c69dff956821c6807 StaticDependenciesID=a3f3b4c206fd53e37b11eb49861c3f71 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000136 seconds.
+  path: Assets/Pacote Template URP/ExampleAssets/Models/Workbench.fbx
+  importAddress: Guid(efe9381559c516743bd05cef82f39ebb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pacote Template URP/ExampleAssets/Models/Workbench.fbx using Guid(efe9381559c516743bd05cef82f39ebb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4428aa3a9295e09a87d5eb692d038384') in 0.020853905 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ba248c8fe6fe762926b95010970ead0 DependenciesID=7bc6e45a6747e2ea758e2f4a74f7912c StaticDependenciesID=e1d0be5b3305776fd99a1c3114bda818 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 35
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Modelos3d/rover/textures/Rover_1001_Roughness.png
+  importAddress: Guid(8db1fdd7bc47e1341a592abd2cdf02b3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Modelos3d/rover/textures/Rover_1001_Roughness.png using Guid(8db1fdd7bc47e1341a592abd2cdf02b3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '640c31478dbb275f21c018b416ffd804') in 0.008491626 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b257072b0417c62d0f378c820cb81e66 DependenciesID=f1279367569ff2191d70bfa6c25a2da4 StaticDependenciesID=91490be8f0785d533444b571ce7692b4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000081 seconds.
+  path: Assets/Pacote Template URP/ExampleAssets/Materials/Plastic_Yellow_Mat.mat
+  importAddress: Guid(bd2d742ee2ce7a740ae0cf992a38be74) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pacote Template URP/ExampleAssets/Materials/Plastic_Yellow_Mat.mat using Guid(bd2d742ee2ce7a740ae0cf992a38be74) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '89433ff7b426d2803763fe6f3068ac8b') in 0.002953702 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=77cb785c4561e789b9e46ba9cd34f8f8 DependenciesID=670dcd837be6325f36fec63b3a3e0f2b StaticDependenciesID=d4241f3013d7ea45aae8d613f1c21ad6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000067 seconds.
+  path: Assets/Pacote Template URP/ExampleAssets/Prefabs/PaintSupplies.prefab
+  importAddress: Guid(283e6530a665e4513959d1cd4883682f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pacote Template URP/ExampleAssets/Prefabs/PaintSupplies.prefab using Guid(283e6530a665e4513959d1cd4883682f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd244efc13b0c222f0ae99c9aceb5c421') in 0.003366379 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2261d4a1c5f40e741ebdf58e6cb3fd21 DependenciesID=d69358ba647943943a6ec09a8e8a0c9c StaticDependenciesID=71aeb3b0d65239cd93c59af2547f8c91 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 24
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Modelos3d/rover/textures/Rover_1001_BaseColor.png
+  importAddress: Guid(366a68ffed2993149af5d46754f47dbb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Modelos3d/rover/textures/Rover_1001_BaseColor.png using Guid(366a68ffed2993149af5d46754f47dbb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c5fc250a88e6a4b968604da009057c46') in 0.009438871 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bad54d5b5b2de424603828643da7cf2c DependenciesID=3f7cdff88a6cf870bd6bb5178b2818dd StaticDependenciesID=8b4065d050cc0cae504078f74be32145 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000096 seconds.
+  path: Assets/Pacote Template URP/ExampleAssets/Materials/Ground_Mat.mat
+  importAddress: Guid(d92ef32394b5f474385d74b565a7bdd7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pacote Template URP/ExampleAssets/Materials/Ground_Mat.mat using Guid(d92ef32394b5f474385d74b565a7bdd7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '203dabe86f67263e396c89defc03e46e') in 0.002498211 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=07bf5704f8fae8eea69ef9691b6f0e53 DependenciesID=3d32e5c9cdfabef3305a9f94ffc2519f StaticDependenciesID=05574f431d9be2db8fdb82b329f17856 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000133 seconds.
+  path: Assets/Modelos3d/rover/textures/Rover_1002_Roughness.png
+  importAddress: Guid(6594008aaf8546f4891dd305f5b1e0f1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Modelos3d/rover/textures/Rover_1002_Roughness.png using Guid(6594008aaf8546f4891dd305f5b1e0f1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'fcfb06d946d486253d56fde9d9a1fe80') in 0.009799055 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=18427b65d85d297516a5a833d744df42 DependenciesID=66321661ae04c0ee1fd585591baaf99b StaticDependenciesID=9d26a89d6309d9e720fd5cc07b774257 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000070 seconds.
+  path: Assets/Pacote Template URP/ExampleAssets/Materials/Plastic_Black_Mat.mat
+  importAddress: Guid(e745492728544aa488aa0429b6068e71) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pacote Template URP/ExampleAssets/Materials/Plastic_Black_Mat.mat using Guid(e745492728544aa488aa0429b6068e71) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a0ffeb6cd2750ba20a02fe5aa58e2912') in 0.002563458 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1cf5d07b77b22d77c2664d1f02d404ad DependenciesID=cf5385a435334dcfe0a8fc6c714b6955 StaticDependenciesID=eddafa40c0364302968987cdbc74bc0e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000113 seconds.
+  path: Assets/Modelos3d/satelite/textures/17572100_1661160117233141_124338075_o.png
+  importAddress: Guid(a3fc7c179d57757438396074fbdfd80f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Modelos3d/satelite/textures/17572100_1661160117233141_124338075_o.png using Guid(a3fc7c179d57757438396074fbdfd80f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b578b1129d198044d4f8b9604da32ef9') in 0.008336114 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e16a289e1a23a90482ee69cc6d1899e8 DependenciesID=f25012252057a77872e93131c28a07e6 StaticDependenciesID=3475355fe94f38db8b27538f155af966 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.097916 seconds.
+  path: Assets/Pacote Template URP/Presets/Defaults/AudioDecompressOnLoad.preset
+  importAddress: Guid(e7689051185d12f4298e1ebb2693a29f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pacote Template URP/Presets/Defaults/AudioDecompressOnLoad.preset using Guid(e7689051185d12f4298e1ebb2693a29f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e6c9b0003a4e0ab196f2d1aac5eb66a7') in 0.001726369 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2c0f39ed0fac02f6fe098871036bf8f8 DependenciesID=0cda7787a15de2a4f5b2ff219b216688 StaticDependenciesID=927aaed18450b4532f97359591a7aaf8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/Stagit/SkyboxEarthPlanets/skyboxes/skyboxv1_mars1.mat
+  importAddress: Guid(edad4bfe0df85fd4bbf8671798717e2d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Stagit/SkyboxEarthPlanets/skyboxes/skyboxv1_mars1.mat using Guid(edad4bfe0df85fd4bbf8671798717e2d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '04f558c858611fe6a18484e8fbb4986d') in 0.002992973 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fd0fc391721bfd7c6d6593cfafb0658c DependenciesID=23351615b1f5a67b93a71c289c76632f StaticDependenciesID=b5b5b3191d636bfe707aaaad15542c75 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000096 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Textures/Brushed Metal 3.jpg
+  importAddress: Guid(f88677df267a41d6be1e7a6133e7d227) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Textures/Brushed Metal 3.jpg using Guid(f88677df267a41d6be1e7a6133e7d227) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6f7895d3a94732de80e4bb9c69f47d48') in 0.005466305 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3ce2ace3aaea2827b881401ac3a93264 DependenciesID=50695576f2846ab06e351b7fc0225d8a StaticDependenciesID=0ef17a60c4a20321754f2072c311e5ba 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000112 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scenes/12 - Link Example.unity
+  importAddress: Guid(9747140c28254be2adc582210dfb89b8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scenes/12 - Link Example.unity using Guid(9747140c28254be2adc582210dfb89b8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ed65322b5ca49a4615a49f03271e2fee') in 0.002187803 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=32eb3aa2fe1921d8505f70c2e0d93241 DependenciesID=2c7736fc50a4534148a4866b520019c0 StaticDependenciesID=54133df289f2eb0a43004e506a30ec6e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scenes/22 - Basic Scripting Example.unity
+  importAddress: Guid(6250f98e58fe4abbaada5d84b7ca846d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scenes/22 - Basic Scripting Example.unity using Guid(6250f98e58fe4abbaada5d84b7ca846d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '434f0e0e397dcbca50ea51e3f04bbb89') in 0.001681637 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=eac0ab5f87a2a599bf58c30cd19c02ed DependenciesID=c082df3f23d3ca7a6af2ccda9839b0eb StaticDependenciesID=11edb9b9a4f2e6ac29886052e8fa6f18 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Stagit/SkyboxEarthPlanets/skyboxes/skyboxv1_moon_earth.mat
+  importAddress: Guid(39770b3bcab0abd4189eb3ea4b27f726) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Stagit/SkyboxEarthPlanets/skyboxes/skyboxv1_moon_earth.mat using Guid(39770b3bcab0abd4189eb3ea4b27f726) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5e1ff84dc938750a15de5052948f5290') in 0.004354324 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0d73587b9f8abcb590ffb20f70a439a3 DependenciesID=6e38616e243bb5117e5df237458664a9 StaticDependenciesID=c1d34a3bb3e7c3aea17b5f11fdd941ac 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextEventCheck.cs
+  importAddress: Guid(d736ce056cf444ca96e424f4d9c42b76) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextEventCheck.cs using Guid(d736ce056cf444ca96e424f4d9c42b76) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3e41497196f5e43e09df8b80034644e7') in 0.001892234 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=04c20e23c94c3c22716de39d2da5c698 DependenciesID=16eb30be7d48b046c4a6c42227402ca0 StaticDependenciesID=dce67f9a25a511aa1c991e0e8ceba527 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000061 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_ExampleScript_01.cs
+  importAddress: Guid(6f2c5b59b6874405865e2616e4ec276a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_ExampleScript_01.cs using Guid(6f2c5b59b6874405865e2616e4ec276a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '67cb3a1fa876ac98bb9cecc39c45c4d5') in 0.002024024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5995bd3b242196ddb00775aa6e845bf4 DependenciesID=81dc2807689718154e9fdab0a592020f StaticDependenciesID=90acfdb6f88018db149ac9fc8bf807e9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000176 seconds.
+  path: Assets/Pacote Template URP/TutorialInfo/Icons/Help_Icon.png
+  importAddress: Guid(34f556d724b1bbf4097ca6220db2c581) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pacote Template URP/TutorialInfo/Icons/Help_Icon.png using Guid(34f556d724b1bbf4097ca6220db2c581) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '236854a6b628e8be96951d0535650a18') in 0.006789636 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4eadd7207cac4676827319b3323582bc DependenciesID=f1ffadfafb2b8711dc534fdd91422bb2 StaticDependenciesID=a13a4b6af7244e517e5197f1d775f3c0 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000230 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Materials/Ground - Logo Scene.mat
+  importAddress: Guid(c719e38f25a9480abd2480ab621a2949) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Materials/Ground - Logo Scene.mat using Guid(c719e38f25a9480abd2480ab621a2949) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9013c8d9f9b5fbe49620bf4ed82cddaf') in 0.002881156 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=01a75fef0cac7de02da23abce6407f7a DependenciesID=d2c663fef62b624857f5ad0596de3aef StaticDependenciesID=5e0163ac749d94ae16095cdb49f37064 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Textures/Small Crate_normal.jpg
+  importAddress: Guid(8878a782f4334ecbbcf683b3ac780966) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Textures/Small Crate_normal.jpg using Guid(8878a782f4334ecbbcf683b3ac780966) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'cbd1bded22e0b446a2ba2c72924fafe7') in 0.006806137 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=02b219989f5d071dfe161e3073dca413 DependenciesID=b5297310f19ea371db7ba4d92dafbfc7 StaticDependenciesID=bac78780346386a88a64a4872ed4e793 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_UiFrameRateCounter.cs
+  importAddress: Guid(24b0dc2d1d494adbbec1f4db26b4cf83) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_UiFrameRateCounter.cs using Guid(24b0dc2d1d494adbbec1f4db26b4cf83) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '355cc87a248108bce7b109bb00b39025') in 0.002656078 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4e896eb94fda3749b2ea377fbd8c24fa DependenciesID=9f57b917fa539272d3c240f3d2acd57b StaticDependenciesID=fba1314198e42ea27c823269df5266ef 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000061 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scripts/ShaderPropAnimator.cs
+  importAddress: Guid(2787a46a4dc848c1b4b7b9307b614bfd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scripts/ShaderPropAnimator.cs using Guid(2787a46a4dc848c1b4b7b9307b614bfd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a5ae9b17fba48de062d9ea0753b00801') in 0.001908676 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=443f8ee8445b33028d50c19eb07fdf36 DependenciesID=ae32dba4f3093f4e6ebcef7ff6fcb978 StaticDependenciesID=0aeefe0c6f2db74a6bea99df5f2d85c6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000087 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scripts/VertexColorCycler.cs
+  importAddress: Guid(91b8ba3d52e041fab2d0e0f169855539) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scripts/VertexColorCycler.cs using Guid(91b8ba3d52e041fab2d0e0f169855539) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '59f23a17a668292976a1789044b858e8') in 0.002084758 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9970a9ebfa8ee7578d3240bd3dd12441 DependenciesID=0dafc89a5f466e13177847a231abf688 StaticDependenciesID=1deed37a530943e825f7ec4ff7d8dbe4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000071 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Textures/Text Overflow - Linked Text Image 1.png
+  importAddress: Guid(4ccf43d26c4748c792174516f4a8fcef) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Textures/Text Overflow - Linked Text Image 1.png using Guid(4ccf43d26c4748c792174516f4a8fcef) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'cc22f776091f366f99d0c5a81e37cb89') in 0.010558964 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=00e2cec540ddedd0853d0821c1ce808c DependenciesID=29d7c2f8ede5e3d7f17de3a9a177fc67 StaticDependenciesID=9dd0ce73d1372c107f64ff30dc68f15e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000066 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Prefabs/Text Popup.prefab
+  importAddress: Guid(b06f0e6c1dfa4356ac918da1bb32c603) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Prefabs/Text Popup.prefab using Guid(b06f0e6c1dfa4356ac918da1bb32c603) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'da3c80ab0b1222a5ae9ed33071136e24') in 0.007510406 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=88ca45f8ace67e78244b00e1354235f2 DependenciesID=bf77f796e3c8da2cfabd779dbd15a406 StaticDependenciesID=9af775e8205c43324ef924abdaccaf58 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 13
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scenes/16 - Linked text overflow mode example.unity
+  importAddress: Guid(9442cda25baa4a0bb544c4d095b00caa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scenes/16 - Linked text overflow mode example.unity using Guid(9442cda25baa4a0bb544c4d095b00caa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7fa3f9d7e6575ca4187d82be9b59026b') in 0.00195735 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6350c36cb5ca5b1ae184da13bc9eb634 DependenciesID=1acfd489471df40a7d49370ed8b90b54 StaticDependenciesID=3535afc5802798302d1051d56ff686ae 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000069 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_DigitValidator.cs
+  importAddress: Guid(1a7eb92a01ed499a987bde9def05fbce) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_DigitValidator.cs using Guid(1a7eb92a01ed499a987bde9def05fbce) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5dfe263778ba531f72a75e78fb0cd85c') in 0.001683226 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9b094c8fac287a357953b2bed3ace3e7 DependenciesID=459c5f0634bec41e2ea01e6e9ef68d13 StaticDependenciesID=5d28ef55bb05d4add030e0887641b403 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000095 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scenes/19 - Masking Texture & Soft Mask.unity
+  importAddress: Guid(9abcd5bd764646568a6ea70d00f9264c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scenes/19 - Masking Texture & Soft Mask.unity using Guid(9abcd5bd764646568a6ea70d00f9264c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '214d3f04993b4e873f3fd5a2d36dbb71') in 0.001900977 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=66074664cc1ed73faece752550934ba9 DependenciesID=7943fffb9389f2a15278ca2dc49f8fb2 StaticDependenciesID=44fd23200067209ce0ee15b104f5bf58 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000129 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scenes/03 - Line Justification.unity
+  importAddress: Guid(21a509e1d3cd49978623fa564adb6f02) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scenes/03 - Line Justification.unity using Guid(21a509e1d3cd49978623fa564adb6f02) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '35cef8427e1054793c4a4200d8870fae') in 0.002071633 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2331df6af2f5c0b5cc3b10f8c9597024 DependenciesID=b5f28d20d301005e1afa8584bcf9d1c6 StaticDependenciesID=a55e284f017e803ecfac8c4b8bccd81a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000079 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scripts/EnvMapAnimator.cs
+  importAddress: Guid(a4b6f99e8bc54541bbd149b014ff441c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scripts/EnvMapAnimator.cs using Guid(a4b6f99e8bc54541bbd149b014ff441c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1e7703b721f7c271886544c857935b66') in 0.002221043 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=287714fb796e04f6912b1377b273d3f7 DependenciesID=23ad42ea2a45a69eeb920156d73c7333 StaticDependenciesID=a1555b9d9d46870d9e67db0de50001ea 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000079 seconds.
+  path: Assets/Stagit/SkyboxEarthPlanets/skyboxes/skyboxv1_jupiter2.mat
+  importAddress: Guid(1b9f8c43104e75a46becdc2d42ffbd87) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Stagit/SkyboxEarthPlanets/skyboxes/skyboxv1_jupiter2.mat using Guid(1b9f8c43104e75a46becdc2d42ffbd87) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '49b861bff1cd03df2d879a1c97d9d0d4') in 0.002557757 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=045a505ba347c0e7a350f3965e3745a9 DependenciesID=9585fe238c13619d76d7a7aafdd68c51 StaticDependenciesID=9625742a16c52c23a0f2055aff2d94c0 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Fonts/Roboto-Bold.ttf
+  importAddress: Guid(4beb055f07aaff244873dec698d0363e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Fonts/Roboto-Bold.ttf using Guid(4beb055f07aaff244873dec698d0363e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '82fe96c57ed1bd8be22de2effac09502') in 0.00822076 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f6a5cc1e2f6913d481d297379a8432dd DependenciesID=0785fa37aab05b59a135e8710b0bd9de StaticDependenciesID=b00eb83aad946eea5d3187f5705ba5c9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scenes/25 - Sunny Days Example.unity
+  importAddress: Guid(f9b4c22e15cff344ba9fc6542a58dd07) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scenes/25 - Sunny Days Example.unity using Guid(f9b4c22e15cff344ba9fc6542a58dd07) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '682ebfac4c77ff1c0f1c3c263d3fafc5') in 0.00231317 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a997ebece1f1cbae76b641e48df3ba8e DependenciesID=7739caa02b5c63d43bdc59780e8b9f48 StaticDependenciesID=bea96e69db350b15a7e56c3b513511c0 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000063 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scripts/WarpTextExample.cs
+  importAddress: Guid(790744c462254b7ba8038e6ed28b3db2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scripts/WarpTextExample.cs using Guid(790744c462254b7ba8038e6ed28b3db2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5db0099bd0f2ee4cffba34fecf6939f4') in 0.001426424 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e0a0d7a7cb8b578ef3fde61615119cb2 DependenciesID=3d14edd0056e261832628f0a4c95999f StaticDependenciesID=848b33441927819fbb3bf9ebf969b40d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000071 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scenes/12a - Text Interactions.unity
+  importAddress: Guid(08572ab7713642c8a60789750f0bce5c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scenes/12a - Text Interactions.unity using Guid(08572ab7713642c8a60789750f0bce5c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '33110d8c6b255d01c125e8f3ddc0e186') in 0.002563419 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=20da5a96ee092fcafe0add5c7e06696a DependenciesID=5ca1aecda3a4b40f3db75e699ac10a65 StaticDependenciesID=dae711ec52280481f471ec8383f7ab07 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000077 seconds.
+  path: Assets/Stagit/SkyboxEarthPlanets/skyboxes/skyboxv1_jupiter1.mat
+  importAddress: Guid(9af527704df03ae4794562070544c949) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Stagit/SkyboxEarthPlanets/skyboxes/skyboxv1_jupiter1.mat using Guid(9af527704df03ae4794562070544c949) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3a4b51a0122040809fbf1a90f9b159c7') in 0.004015953 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=526df50c573f99b6ecb1ee62ee1a8fee DependenciesID=ca522795bac7ef76552dca08458bf6c7 StaticDependenciesID=08a071f313de78e5df1f3964272650f7 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000194 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scenes/02 - Multi-line TextMesh Pro.unity
+  importAddress: Guid(251716609f634449bfe8ce75c0ed78fe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scenes/02 - Multi-line TextMesh Pro.unity using Guid(251716609f634449bfe8ce75c0ed78fe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5758e97810039b73085590237325eb17') in 0.001962221 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f575ee9e1f470da7584d9c7f95f7813e DependenciesID=b709b8534165f9b53da4bd8f56654de8 StaticDependenciesID=8277194e21543d7dcda111bcb0d69af5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000116 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Materials/Ground - Surface Shader Scene.mat
+  importAddress: Guid(aadd5a709a48466c887296bb5b1b8110) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Materials/Ground - Surface Shader Scene.mat using Guid(aadd5a709a48466c887296bb5b1b8110) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4d3f353d3ccd1d39dfc6633cab888037') in 0.003444584 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b00d5f5f655ea56af221b8fdac0bd1d4 DependenciesID=3ecfb44823337f665f7514cbd44b46be StaticDependenciesID=2c0de4a4db87105201945bc6290ba2b3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scenes/08 - Improved Text Alignment.unity
+  importAddress: Guid(5fe2257128d9401fad0790f581dc8a6f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scenes/08 - Improved Text Alignment.unity using Guid(5fe2257128d9401fad0790f581dc8a6f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'eb2098f89957e6f9627a2e52165ef6f2') in 0.001841984 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=175783314175c4f27a7a8cfc5696ccd3 DependenciesID=8b22706dc8eea04e99d003649349e687 StaticDependenciesID=09e257fce39290b23c45843579a08c23 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000070 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scenes/20 - Input Field with Scrollbar.unity
+  importAddress: Guid(337f92480dd24675aae9e79210fb1ad9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scenes/20 - Input Field with Scrollbar.unity using Guid(337f92480dd24675aae9e79210fb1ad9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd97331a47124eb2d96f36d6855c7404c') in 0.002436527 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9c7c1df5c3e3480c37f0a521539c9bf5 DependenciesID=f1df4ff63ba8c23f0e2d249efc981e68 StaticDependenciesID=8ad0de6c9bd6ff5632694365611bf7ff 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000128 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scripts/VertexShakeB.cs
+  importAddress: Guid(e4e0d9ccee5f4950be8979268c9014e0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scripts/VertexShakeB.cs using Guid(e4e0d9ccee5f4950be8979268c9014e0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ae3c91563aab683b8b0dbd71910668d4') in 0.001688579 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=317164b79b8ed054ed71f31c5143cc12 DependenciesID=de7a35d05c235e7b825d4082216c4cbb StaticDependenciesID=310cf453eca8562ca47bbe5e79e7a187 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000130 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Textures/Floor Cement.jpg
+  importAddress: Guid(283f897e4925411ebbaa758b4cb13fc2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Textures/Floor Cement.jpg using Guid(283f897e4925411ebbaa758b4cb13fc2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '505d427a701579a59d0d43456f43935b') in 0.00687362 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4ca8db391ed86d9ef2b0feb992cf1fed DependenciesID=4312b4b6344db03c250028e08b942bca StaticDependenciesID=6566fdd2a313269c0bce243de430bbde 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000104 seconds.
+  path: Assets/Pacote Template URP/TutorialInfo/Scripts/Readme.cs
+  importAddress: Guid(fcf7219bab7fe46a1ad266029b2fee19) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pacote Template URP/TutorialInfo/Scripts/Readme.cs using Guid(fcf7219bab7fe46a1ad266029b2fee19) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '332f35a787b58c8b84a2e094909ee6be') in 0.001499056 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=936818a1aaba901c84d3fc100e1dee5f DependenciesID=fa2c00a45091c07077b7dc937e4e938f StaticDependenciesID=bc66f4e81f0b51abc118c0bc7dcc093e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000151 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scripts/TeleType.cs
+  importAddress: Guid(e32c266ee6204b21a427753cb0694c81) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scripts/TeleType.cs using Guid(e32c266ee6204b21a427753cb0694c81) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '58e5056a26a38fc56e02960257721c85') in 0.001531559 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9703374ccade59ff2977dfdb7a147c87 DependenciesID=8e77a0aa0370ed2838498caf34c9d123 StaticDependenciesID=717a3bb2b673777a529198b8115cfbbb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000124 seconds.
+  path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat
+  importAddress: Guid(e73a58f6e2794ae7b1b7e50b7fb811b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat using Guid(e73a58f6e2794ae7b1b7e50b7fb811b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e28f060e89d401a2b3cc5380fd7d07bb') in 0.016397085 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bae1e18675694545999e11ea80a0c77a DependenciesID=f375f617e8a7b885e40a7b4d342e02ad StaticDependenciesID=88019135da2da4fcd85cec6acfa02a85 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000059 seconds.
+  path: Assets/Stagit/SkyboxEarthPlanets/skyboxes/skyboxv1_jupiter.mat
+  importAddress: Guid(360289ae609262c4bb604b3487c6db93) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Stagit/SkyboxEarthPlanets/skyboxes/skyboxv1_jupiter.mat using Guid(360289ae609262c4bb604b3487c6db93) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd43ec04f03fc921aa90ad62a3a3acfd6') in 0.002891004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=47a2b163a7beaa5cbd5d5704faf3fde1 DependenciesID=4d9834744a0f84be25b17320710cd0f2 StaticDependenciesID=aeb8c7f9c522f842ffcf9d551ca2aaaa 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000069 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scenes/Benchmark (Floating Text).unity
+  importAddress: Guid(16177da2e3254cee91944756d5f8ddd3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scenes/Benchmark (Floating Text).unity using Guid(16177da2e3254cee91944756d5f8ddd3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5881e193357898cbc2f075bf42e59c0a') in 0.00270318 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=623477ff15f211dc7224b5584a1ecec6 DependenciesID=84b5d2eb78e9521a5981406de6e3a776 StaticDependenciesID=8c91ee065a8fa7bddf032d40078bb4bb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000100 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark03.cs
+  importAddress: Guid(a73109742c8d47ac822895a473300c29) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark03.cs using Guid(a73109742c8d47ac822895a473300c29) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'cf579163fef98e2511d76b0615f3c149') in 0.001540194 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e7d654f7f3d4002ab83849105870cfc7 DependenciesID=8bef4b310472b0d706d704e7d21d7b90 StaticDependenciesID=2664abffca018359daf6d755e163a85a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000124 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Textures/Fruit Jelly (B&W).jpg
+  importAddress: Guid(1cdc5b506b1a4a33a53c30669ced1f51) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Textures/Fruit Jelly (B&W).jpg using Guid(1cdc5b506b1a4a33a53c30669ced1f51) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5650cc6c88e8a58580dd8f91deef5812') in 0.007667355 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e3f8da76bf56b828a4e8af727baafb2f DependenciesID=33a1fb14cdd38848efd2ce9649fbf078 StaticDependenciesID=7dfc1d4d9d22eed8a100064430f6202e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000077 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scripts/ChatController.cs
+  importAddress: Guid(53d91f98a2664f5cb9af11de72ac54ec) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scripts/ChatController.cs using Guid(53d91f98a2664f5cb9af11de72ac54ec) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '64dda2da8aa5d7817186d8065c97980f') in 0.001679405 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8e74274af611ec9d289e2ef473c190e4 DependenciesID=b0b401894c2409de288a1e1a882b5652 StaticDependenciesID=8917539df4bda088032a81d7c2589a2a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000104 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextEventHandler.cs
+  importAddress: Guid(1312ae25639a4bae8e25ae223209cc50) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextEventHandler.cs using Guid(1312ae25639a4bae8e25ae223209cc50) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '06c56f621ca0197bc5b5d0d232d9c459') in 0.001852003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fb4ac4defa7eb23c98c015b8903320e9 DependenciesID=b2fcaf7b3abc5d1183b8548233322245 StaticDependenciesID=851af15eabb1bbdf15d86a9b8aa3793c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000110 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Materials/Crate - Surface Shader Scene.mat
+  importAddress: Guid(e6b9b44320f4448d9d5e0ee634259966) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Materials/Crate - Surface Shader Scene.mat using Guid(e6b9b44320f4448d9d5e0ee634259966) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e987cebdeb8239b8c0cc79e01fd7a973') in 0.055137857 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=202d6b3aca856adbf37908701bc89a62 DependenciesID=5e18a765acb37a9116a038ca2ff1c87a StaticDependenciesID=e1d8c9948a975f93a8713111cd3ae9bf 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000102 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scenes/07 - Superscript & Subscript Example.unity
+  importAddress: Guid(03ec435d4b7140e9b2d87f79136d8374) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scenes/07 - Superscript & Subscript Example.unity using Guid(03ec435d4b7140e9b2d87f79136d8374) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8b2beb744b11b982f3ce1a1924812cf3') in 0.002894294 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fbf0caffa60d196f0bd7b0a4959db7ad DependenciesID=30689f2a4e78119bf2697706e2e21a4d StaticDependenciesID=c80de78250a74fa19fd62a0bed5c89d9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000089 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scenes/15 - Inline Graphics & Sprites.unity
+  importAddress: Guid(e76e6c0f81964cbda3fe0b7d26ed8060) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scenes/15 - Inline Graphics & Sprites.unity using Guid(e76e6c0f81964cbda3fe0b7d26ed8060) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '402641a6319490f5685be6a8e1fc9bec') in 0.002622921 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ead5456b7d71027df50d2e54520cba54 DependenciesID=0747ed873ca04227bc3342077a35f43c StaticDependenciesID=5e26c399827767fcf2d698b09612d3e7 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000137 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scripts/ObjectSpin.cs
+  importAddress: Guid(4f19c7f94c794c5097d8bd11e39c750d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scripts/ObjectSpin.cs using Guid(4f19c7f94c794c5097d8bd11e39c750d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '65f3e83bf627fb2b5a2b1f67ebead51c') in 0.002414652 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8e71f13c6144d9d598109c30d80041bd DependenciesID=4c6e91256c505d05a4fcd4707c76a355 StaticDependenciesID=b616f067d0c68fd49d0961ceb2d050fb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000111 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scenes/18 - ScrollRect & Masking & Layout.unity
+  importAddress: Guid(03f9d74cec8e4b94a29d2dfd177c821b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scenes/18 - ScrollRect & Masking & Layout.unity using Guid(03f9d74cec8e4b94a29d2dfd177c821b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '28bd5e0a8a9e4c44f2bc899f0f62b312') in 0.004226023 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1c114931a090226a15378ab7e32b59d7 DependenciesID=7bf2a81a17fa87bcf754cf12b0d18732 StaticDependenciesID=d48d37a34db597fe42a3dd5e35360325 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Textures/Sunny Days - Seamless.jpg
+  importAddress: Guid(17c350171f7a3ca479f830547c66d187) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Textures/Sunny Days - Seamless.jpg using Guid(17c350171f7a3ca479f830547c66d187) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e7447c91ba065505b3721a5c5b68582f') in 0.005904354 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=915aa53b4ce2e7a4e2ddc4d9bcea6a56 DependenciesID=afb6ef5e2ea35669be769581c83b28f8 StaticDependenciesID=f73eef0758210f48aa5fc98cd02d8ceb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000158 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Textures/Small Crate_diffuse.jpg
+  importAddress: Guid(602cb87b6a29443b8636370ea0751574) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Textures/Small Crate_diffuse.jpg using Guid(602cb87b6a29443b8636370ea0751574) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'dbde9b4630025e16786b33e45fd4b0dc') in 0.007049754 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cacaf2e73b846bb4e9fa15d0ce7128b7 DependenciesID=b2f3ea18a32b815eea1b736827a919ec StaticDependenciesID=7b727f8fb5f073f4cf0a208cb43a10da 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Stagit/SkyboxEarthPlanets/scenes/skyboxEarthProDemo.unity
+  importAddress: Guid(a2dc8f4ed1902e14b8efcc6fb7982ed0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Stagit/SkyboxEarthPlanets/scenes/skyboxEarthProDemo.unity using Guid(a2dc8f4ed1902e14b8efcc6fb7982ed0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f2936f14549d3d84ab3ba38a08537291') in 0.002576574 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=857423338e730146b712ea3ada977799 DependenciesID=9cf48cc1e81987bc34c9bb252bf7ab7e StaticDependenciesID=a00e7e32a9f0008ac9f39e4f6f5924b8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/Stagit/SkyboxEarthPlanets/skyboxes/skyboxv1_earthfar.mat
+  importAddress: Guid(d6ee7bd7b98e3e541a4f5561d7198072) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Stagit/SkyboxEarthPlanets/skyboxes/skyboxv1_earthfar.mat using Guid(d6ee7bd7b98e3e541a4f5561d7198072) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b7172cea87a9388be45d09fa4debdd82') in 0.002356158 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d9be8d7e849a0ddb84c9e371d1322bcc DependenciesID=621448d1099a9b1312e4f36880e1f4e6 StaticDependenciesID=24f898dea4dd54bd15aade359ff81f0c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Fonts/Oswald-Bold - OFL.txt
+  importAddress: Guid(d2cf87a8a7a94aa8b80dff1c807c1178) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Fonts/Oswald-Bold - OFL.txt using Guid(d2cf87a8a7a94aa8b80dff1c807c1178) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd09268e41f3efa9c42bec9a2781d9d2a') in 0.001504546 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9fe7c02e0f59cd880b868f4ed726952f DependenciesID=0d7d78a4bdf956c5ea86072e39d2f617 StaticDependenciesID=840b5d8f2bf408f9e12e9d4c937384bb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000088 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Textures/Mask Zig-n-Zag.psd
+  importAddress: Guid(bb8dfcd263ad4eb383a33d74a720be6f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Textures/Mask Zig-n-Zag.psd using Guid(bb8dfcd263ad4eb383a33d74a720be6f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c7e38a8eee1f3e239a69a4db3fad76d8') in 0.008335303 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1ef26755c0b339b3a919c492a06f72b4 DependenciesID=9f7595f7bd3b0c4d824a92ed4679a2ed StaticDependenciesID=eb0ce72b08a9c4f0036fe7c36711c0b9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000088 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scenes/17 - Old Computer Terminal.unity
+  importAddress: Guid(3e2e4d7b0bed4cf9ab827e9f32448f69) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scenes/17 - Old Computer Terminal.unity using Guid(3e2e4d7b0bed4cf9ab827e9f32448f69) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'fd3993a7e072bda2ac07426397e5b7f8') in 0.002377796 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ec5ac936a5924c1ea96a7d74fbafcca3 DependenciesID=383f81ecc8c990045894ddb6f5312e13 StaticDependenciesID=49e38ef910179a020d577e2062037075 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000134 seconds.
+  path: Assets/Stagit/SkyboxEarthPlanets/script/skyboxspace_demo_v1.cs
+  importAddress: Guid(31fef554529251f429b3baa00a92fbf4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Stagit/SkyboxEarthPlanets/script/skyboxspace_demo_v1.cs using Guid(31fef554529251f429b3baa00a92fbf4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'af910c4eaa8e88dde27818fd074438b0') in 0.001523196 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2b7bdf71f60a317d1bd4743cddf172de DependenciesID=09177ec4bf6001459efa826e447545ad StaticDependenciesID=75b949b2e79ab090d84f863c7f47a72c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000147 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Fonts/Anton.ttf
+  importAddress: Guid(997a43b767814dd0a7642ec9b78cba41) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Fonts/Anton.ttf using Guid(997a43b767814dd0a7642ec9b78cba41) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '624fd43003fa32b980177582a5fea562') in 0.004548885 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=77c45b6d756ac642d2f8674ff1d2485a DependenciesID=d8072958bbcc77dcddfbcfff6c89fae4 StaticDependenciesID=76189f773e3e18e5d45553de3c44f5d9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Fonts/Electronic Highway Sign.TTF
+  importAddress: Guid(8a2b9e2a607dd2143b58c44bc32410b4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Fonts/Electronic Highway Sign.TTF using Guid(8a2b9e2a607dd2143b58c44bc32410b4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9a03480a699ffef688b5f320236022ab') in 0.00434485 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e6193cf8b9281e6fa8d7d85890eba5cf DependenciesID=71dc5d56ee2218be679a464fa8ccea5c StaticDependenciesID=3d129efdb76da888b9de9110c0cf39b9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000111 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scripts/TextConsoleSimulator.cs
+  importAddress: Guid(43bcd35a1c0c40ccb6d472893fe2093f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scripts/TextConsoleSimulator.cs using Guid(43bcd35a1c0c40ccb6d472893fe2093f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6aea86bbb5b9d4c0ef8c6117a93175dc') in 0.001702476 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=aaa86bd06d750a7358b5d2b4cab26852 DependenciesID=2f3dd277906c4a52f90c8872dec4ba03 StaticDependenciesID=72e3fd52a5046304b70dfa263cf89404 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000126 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scripts/SkewTextExample.cs
+  importAddress: Guid(d412675cfb3441efa3bf8dcd9b7624dc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scripts/SkewTextExample.cs using Guid(d412675cfb3441efa3bf8dcd9b7624dc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '40db3f49ad8bbc5f11f6dbd738e4b6d6') in 0.003557755 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4fc5017624d37fda5d8c460937ca5fbd DependenciesID=71b0afb62a748fe3aaf24ec357ef5a21 StaticDependenciesID=9c1dd545761f4905fa534695c9837d40 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000067 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Textures/Gradient Vertical (Color).jpg
+  importAddress: Guid(03d0538de6e24c0f819bfc9ce084dfa9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Textures/Gradient Vertical (Color).jpg using Guid(03d0538de6e24c0f819bfc9ce084dfa9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ec8ff191cb9fa4081e79ddf352e746dd') in 0.005578392 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5c7abee7b12f31b950b1f86b298ff554 DependenciesID=8d1fec0ee1644f4f4e2e5bd7957d124c StaticDependenciesID=77a21e41cf77f67bdc28ff230c4593c0 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000071 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Textures/Wipe Pattern - Diagonal.psd
+  importAddress: Guid(ed5290d8df18488780e2996b9b882f01) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Textures/Wipe Pattern - Diagonal.psd using Guid(ed5290d8df18488780e2996b9b882f01) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '12dd57a20831a50b6ac87a8027e409c8') in 0.005923247 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=15949ff9bf34f1fcd74ac7888ceb4c15 DependenciesID=239552dec11afa9651c02103d2c80650 StaticDependenciesID=e6c566f7a3e355d8dd414b484f63a62a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000063 seconds.
+  path: Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset
+  importAddress: Guid(c41005c129ba4d66911b75229fd70b45) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset using Guid(c41005c129ba4d66911b75229fd70b45) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ac72adaa2c929bb2ca93ccaed963b78b') in 0.002506547 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c78e13ddd4113e7b1ccf93198fccd517 DependenciesID=a5ba05aa59561e20df74702cf9e15243 StaticDependenciesID=068ac2821dacc3dff5c8d3664b141deb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Stagit/SkyboxEarthPlanets/skyboxes/skyboxv1_mars2.mat
+  importAddress: Guid(e4dd61a45527f2b4299e7fa072861256) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Stagit/SkyboxEarthPlanets/skyboxes/skyboxv1_mars2.mat using Guid(e4dd61a45527f2b4299e7fa072861256) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6c3e99723e2a69295546cfc5ab678095') in 0.002490377 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=11c7427f610336bf1047ce4397ce749f DependenciesID=0e0a8216f23b1b8727f769d9984eb97b StaticDependenciesID=ad9fd5a04021fc0e83134b4768d19350 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000124 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scenes/11 - The Style Tag.unity
+  importAddress: Guid(84ed36ad77dd4956b2ffe3769f759879) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scenes/11 - The Style Tag.unity using Guid(84ed36ad77dd4956b2ffe3769f759879) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6d6a0ced9357c100b1a603ee7f41324b') in 0.001927894 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6d6d5f7d2844d4d5d937e891589035b3 DependenciesID=be437795528efd90c303a29feb07c1ec StaticDependenciesID=5b281e467e49f9252b5fed0f564882a0 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000182 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scenes/06 - Extra Rich Text Examples.unity
+  importAddress: Guid(39a1fa96ad2a449b908fca29d4297a74) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scenes/06 - Extra Rich Text Examples.unity using Guid(39a1fa96ad2a449b908fca29d4297a74) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8a739af81f24e679676a4fa9ee9c6bf8') in 0.001874198 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ff07fb3410ce3477ba81c7bff9123ad9 DependenciesID=a7138d14acbeb8ab2a3ba7bcf1da51b8 StaticDependenciesID=269f6014f81948d27e8a5176ef6b60fd 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000062 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Textures/Gradient Diagonal (Color).jpg
+  importAddress: Guid(2ce5c55e85304b819a1826ecbc839aa5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Examples & Extras/Textures/Gradient Diagonal (Color).jpg using Guid(2ce5c55e85304b819a1826ecbc839aa5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '458363c7547dbd5a0e2f5e573281be01') in 0.00598922 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=51ed271feabc5c13a1500ac3cbc6cb35 DependenciesID=32487a037178098b374e69b9ee9db4c8 StaticDependenciesID=8c2fec60af6c75ea9c4749a56012bd14 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000105 seconds.
+  path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset
+  importAddress: Guid(2e498d1c8094910479dc3e1b768306a4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset using Guid(2e498d1c8094910479dc3e1b768306a4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5cc89a00bfd7ccf8b207f5fd5299a05d') in 0.003657866 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3799aa0f7763fee662c325d22ea668df DependenciesID=0d10cc226216ca6d335822fa7a973305 StaticDependenciesID=f14f5aad08149d505354975289787be4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 126.890924 seconds.
+  path: Assets/New Terrain.asset
+  importAddress: Guid(67c84ac1d63db0d4396ab40f0b01d25b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Terrain.asset using Guid(67c84ac1d63db0d4396ab40f0b01d25b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'a00730170e19ec0972fe38bd71f9d41e') in 0.055029726 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=98b31866f14435d14e59eea4119ac16b DependenciesID=c585aec0fb2d41edadbd8488ea9dd8b3 StaticDependenciesID=33e77b80c84a5e4cc3ff4f47623f8233 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000248 seconds.
+  path: Assets/New Terrain 2.asset
+  importAddress: Guid(65945a64760c07d42a4dede04dac2695) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Terrain 2.asset using Guid(65945a64760c07d42a4dede04dac2695) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'fa99a15a1b6fd61b72a79e68d870991f') in 0.009725273 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=98960d8d0510d30b86629a9183576aea DependenciesID=39e2fb639135aa866a34acb33c9c75bb StaticDependenciesID=c4afc2e733689d9428764f6d1cdbcddc 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.137072 seconds.
+  path: Assets/TextMesh Pro
+  importAddress: Guid(f54d1bd14bd3ca042bd867b519fee8cc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TextMesh Pro using Guid(f54d1bd14bd3ca042bd867b519fee8cc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'ea19a282ccbfa648f70272e71dad45c7') in 0.000314426 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bd906605dceaecd9b8038a2e2137302a DependenciesID=2252bb45659f407a3b376f37c7957e78 StaticDependenciesID=33c08d7a5fc33dd6eec764ed93399b30 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 99 unused Assets / (0.9 MB). Loaded Objects now: 714.
+Memory consumption went from 106.4 MB to 105.5 MB.
+Total: 6.772134 ms (FindLiveObjects: 0.100000 ms CreateObjectMapping: 0.009250 ms MarkObjects: 6.095397 ms  DeleteObjects: 0.566279 ms)
+
+Prepare: number of updated asset objects reloaded= 13
