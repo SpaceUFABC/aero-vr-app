@@ -1,11 +1,10 @@
 
-=== Sat Apr 18 18:22:39 2026
+=== Fri Sep 29 21:39:43 2023
 
 Packages were changed.
-Update Mode: resetToDefaultDependencies
+Update Mode: mergeDefaultDependencies
 
 The following packages were added:
-  com.unity.modules.adaptiveperformance@1.0.0
   com.unity.modules.ai@1.0.0
   com.unity.modules.androidjni@1.0.0
   com.unity.modules.animation@1.0.0
@@ -32,11 +31,14 @@ The following packages were added:
   com.unity.modules.unitywebrequestaudio@1.0.0
   com.unity.modules.unitywebrequesttexture@1.0.0
   com.unity.modules.unitywebrequestwww@1.0.0
-  com.unity.modules.vectorgraphics@1.0.0
   com.unity.modules.vehicles@1.0.0
   com.unity.modules.video@1.0.0
   com.unity.modules.vr@1.0.0
   com.unity.modules.wind@1.0.0
   com.unity.modules.xr@1.0.0
-  com.unity.modules.accessibility@1.0.0
-  com.unity.multiplayer.center@1.0.1
+The following packages were updated:
+  com.unity.collab-proxy from version 1.7.1 to 2.0.5
+  com.unity.render-pipelines.universal from version 13.1.0 to 14.0.8
+  com.unity.timeline from version 1.6.2 to 1.7.5
+  com.unity.xr.legacyinputhelpers from version 2.1.8 to 2.1.10
+  com.unity.visualscripting from version 1.7.7 to 1.8.0
