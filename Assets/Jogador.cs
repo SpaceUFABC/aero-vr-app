@@ -7,33 +7,33 @@ using UnityEngine.XR.Management;
 public class Jogador : MonoBehaviour
 {
     public int pontuacao = 0;
-    public TextMeshPro textoPontuacao; // Referência ao TextMeshPro onde a pontuação será exibida
-    private Rigidbody rb; // Referência ao Rigidbody do jogador
-    private Camera mainCamera; // Referência à câmera principal
+    public TextMeshPro textoPontuacao; // Referï¿½ncia ao TextMeshPro onde a pontuaï¿½ï¿½o serï¿½ exibida
+    private Rigidbody rb; // Referï¿½ncia ao Rigidbody do jogador
+    private Camera mainCamera; // Referï¿½ncia ï¿½ cï¿½mera principal
     public float velocidade = 4f; // A velocidade constante do jogador em metros por segundo
     private const float _defaultFieldOfView = 60.0f;
 
 
     private void Start()
     {
-        rb = GetComponent<Rigidbody>(); // Obtém a referência ao Rigidbody
-        mainCamera = Camera.main; // Obtém a câmera principal da cena
+        rb = GetComponent<Rigidbody>(); // Obtï¿½m a referï¿½ncia ao Rigidbody
+        mainCamera = Camera.main; // Obtï¿½m a cï¿½mera principal da cena
         AtualizarPontuacaoUI();
     }
 
     private void FixedUpdate()
     {
-        // Verifique se o Rigidbody foi atribuído corretamente
+        // Verifique se o Rigidbody foi atribuï¿½do corretamente
         if (rb != null)
         {
-            // Obtém a direção da câmera principal
+            // Obtï¿½m a direï¿½ï¿½o da cï¿½mera principal
             Vector3 direcao = mainCamera.transform.forward;
 
-            // Calcula a velocidade do jogador na mesma direção da câmera
+            // Calcula a velocidade do jogador na mesma direï¿½ï¿½o da cï¿½mera
             Vector3 velocidadeJogador = direcao * velocidade;
 
             // Aplica a velocidade ao Rigidbody do jogador
-            rb.velocity = velocidadeJogador;
+            rb.linearVelocity = velocidadeJogador;
         }
     }
 
@@ -41,17 +41,17 @@ public class Jogador : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("ObjetoColisao"))
         {
-            // Incrementa a pontuação
+            // Incrementa a pontuaï¿½ï¿½o
             pontuacao++;
 
             // Aumenta a velocidade
             float aumentoDeVelocidade = 2 * pontuacao; // Aumento de velocidade por ponto
             velocidade += aumentoDeVelocidade;
 
-            // Atualiza o TextMeshPro de pontuação
+            // Atualiza o TextMeshPro de pontuaï¿½ï¿½o
             AtualizarPontuacaoUI();
 
-            // Aplica uma força na direção -Z para lançar o jogador para frente
+            // Aplica uma forï¿½a na direï¿½ï¿½o -Z para lanï¿½ar o jogador para frente
             LancaJogador();
         }
 
@@ -63,19 +63,19 @@ public class Jogador : MonoBehaviour
 
     private void LancaJogador()
     {
-        // Cria um vetor na direção -Z
+        // Cria um vetor na direï¿½ï¿½o -Z
         Vector3 direcao = Vector3.back * 600000f*(1+(pontuacao+1)/10);
 
-        // Aplica uma força ao Rigidbody para lançar o jogador na direção -Z
+        // Aplica uma forï¿½a ao Rigidbody para lanï¿½ar o jogador na direï¿½ï¿½o -Z
         rb.AddForce(direcao, ForceMode.Impulse);
 
-        // Gera um valor aleatório entre -1 e 1 para determinar a direção Y (cima ou baixo)
+        // Gera um valor aleatï¿½rio entre -1 e 1 para determinar a direï¿½ï¿½o Y (cima ou baixo)
         float aleatorioY = Random.Range(-1f, 1f);
 
-        // Calcula a força na direção Y baseada no valor aleatório
-        Vector3 forcaY = Vector3.up * 200000f * aleatorioY* (1 + (pontuacao + 1) / 10); // Ajuste a força de acordo com suas necessidades
+        // Calcula a forï¿½a na direï¿½ï¿½o Y baseada no valor aleatï¿½rio
+        Vector3 forcaY = Vector3.up * 200000f * aleatorioY* (1 + (pontuacao + 1) / 10); // Ajuste a forï¿½a de acordo com suas necessidades
 
-        // Aplica a força na direção Y
+        // Aplica a forï¿½a na direï¿½ï¿½o Y
         rb.AddForce(forcaY, ForceMode.Impulse);
     }
 
@@ -83,16 +83,16 @@ public class Jogador : MonoBehaviour
 
     private void AtualizarPontuacaoUI()
     {
-        // Verifique se o TextMeshPro foi atribuído corretamente
+        // Verifique se o TextMeshPro foi atribuï¿½do corretamente
         if (textoPontuacao != null)
         {
-            // Atualiza o TextMeshPro para exibir a pontuação atual
+            // Atualiza o TextMeshPro para exibir a pontuaï¿½ï¿½o atual
             textoPontuacao.text = "Placar: " + pontuacao.ToString();
         }
     }
     private void EncerrarJogo()
     {
-        // Aqui você pode adicionar lógica para encerrar o jogo, como recarregar a cena ou exibir uma tela de game over
+        // Aqui vocï¿½ pode adicionar lï¿½gica para encerrar o jogo, como recarregar a cena ou exibir uma tela de game over
         // Neste exemplo, recarregaremos a cena atual
         StopXR();
         SceneManager.LoadScene(0);

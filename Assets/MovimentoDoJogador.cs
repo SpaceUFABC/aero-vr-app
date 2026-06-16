@@ -6,32 +6,32 @@ public class MovimentoDoJogador : MonoBehaviour
     // A velocidade constante do astronauta em metros por segundo
     public float speed = 5f;
 
-    // A referência à câmera principal
+    // A referï¿½ncia ï¿½ cï¿½mera principal
     private Camera mainCamera;
 
     // O rigidbody do astronauta
     private Rigidbody rb;
 
-    // Inicializa as variáveis
+    // Inicializa as variï¿½veis
     void Start()
     {
-        // Obtém a câmera principal da cena
+        // Obtï¿½m a cï¿½mera principal da cena
         mainCamera = Camera.main;
 
-        // Obtém o rigidbody do astronauta
+        // Obtï¿½m o rigidbody do astronauta
         rb = GetComponent<Rigidbody>();
     }
 
-    // Atualiza a física do astronauta
+    // Atualiza a fï¿½sica do astronauta
     void FixedUpdate()
     {
-        // Obtém a direção da câmera principal
+        // Obtï¿½m a direï¿½ï¿½o da cï¿½mera principal
         Vector3 direction = mainCamera.transform.forward;
 
-        // Calcula a velocidade do astronauta na mesma direção da câmera
+        // Calcula a velocidade do astronauta na mesma direï¿½ï¿½o da cï¿½mera
         Vector3 velocity = direction * speed;
 
         // Aplica a velocidade ao rigidbody do astronauta
-        rb.velocity = velocity;
+        rb.linearVelocity = velocity;
     }
 }
